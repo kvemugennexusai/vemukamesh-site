@@ -1,0 +1,198 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+import { sortByDate, formatDate, readMinutes } from '../utils';
+
+const posts = (await getCollection('writing')).sort(sortByDate);
+const recent = posts.slice(0, 3);
+
+const highlights = [
+  {
+    metric: '$500M+ ARR',
+    title: 'Platform GTM at scale',
+    body: 'Led GTM strategy for VMware Cross-Cloud; drove $250M ARR in 8 months at 25% CAGR.',
+    href: '/projects',
+  },
+  {
+    metric: 'AI in production',
+    title: 'EDB Envoy — agentic RAG',
+    body: 'Built and shipped enterprise-wide: 30% deflection improvement in six months.',
+    href: '/projects',
+  },
+  {
+    metric: 'Writing',
+    title: 'The strategy–engineering interface',
+    body: 'Essays on AI platforms, enterprise GTM, and edge-to-data-center systems.',
+    href: '/writing',
+  },
+];
+
+const credentials = ['VMware', 'EDB', 'Salesforce', 'DataRobot', 'McKinsey'];
+const silicon = ['Broadcom', 'AMD', 'Silicon Graphics'];
+---
+
+<Base title={SITE.title} description={SITE.description}>
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="readout readout--accent eyebrow">GTM Strategy · Cloud &amp; AI Platforms</p>
+    <h1>Kamesh Vemu</h1>
+    <p class="subhead">GTM strategy executive for cloud &amp; AI platforms. Engineer first.</p>
+    <p class="intro">
+      I've spent 15+ years building go-to-market strategy for enterprise technology — leading GTM for
+      VMware's $500M+ ARR Cross-Cloud platform, standing up the GTM strategy function for EDB's AI
+      data platform, and shipping EDB Envoy, a production agentic RAG system, from concept to
+      enterprise-wide deployment. Before strategy, I designed silicon: the industry's first 10G
+      Ethernet switch at Broadcom/NetLogic and x86 microprocessors at AMD. That arc — from
+      transistors to term sheets — is the throughline in how I work and what I write about.
+    </p>
+
+    <div class="cta">
+      <a class="btn btn--primary" href="/writing">Read the writing</a>
+      <a class="btn" href="/resume">View résumé</a>
+    </div>
+
+    <div class="credrail" aria-label="Career track record">
+      <div class="cred">
+        <span class="readout">Strategy &amp; GTM</span>
+        <ul>{credentials.map((c) => <li>{c}</li>)}</ul>
+      </div>
+      <div class="cred">
+        <span class="readout readout--accent">Silicon foundation</span>
+        <ul>{silicon.map((c) => <li>{c}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="wrap block">
+    <hr class="trace" />
+    <div class="cards">
+      {highlights.map((h) => (
+        <a class="card" href={h.href}>
+          <span class="readout readout--accent">{h.metric}</span>
+          <h3>{h.title}</h3>
+          <p>{h.body}</p>
+          <span class="card-go" aria-hidden="true">→</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- RECENT WRITING -->
+  <section class="wrap block">
+    <div class="block-head">
+      <h2>Recent writing</h2>
+      <a class="alllink readout" href="/writing">All essays →</a>
+    </div>
+    <ul class="post-list">
+      {recent.map((p) => (
+        <li>
+          <a href={`/writing/${p.id}/`}>
+            <div class="pl-meta readout">
+              <time datetime={p.data.pubDate.toISOString()}>{formatDate(p.data.pubDate)}</time>
+              <span>{readMinutes(p.body)} min read</span>
+            </div>
+            <h3>{p.data.title}</h3>
+            <p>{p.data.description}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .hero { padding-top: clamp(2.5rem, 7vw, 5rem); }
+  .eyebrow { margin-bottom: 1.1rem; }
+  .hero h1 { margin-bottom: 0.5rem; }
+  .subhead {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(1.15rem, 2.6vw, 1.5rem);
+    color: var(--ink-soft);
+    line-height: 1.3;
+    margin-bottom: 1.6rem;
+    max-width: 30ch;
+  }
+  .intro { max-width: 62ch; color: var(--ink-soft); font-size: 1.12rem; }
+
+  .cta { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.8rem; }
+  .btn {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.7rem 1.25rem;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color 0.15s, background 0.15s, color 0.15s;
+  }
+  .btn:hover { border-color: var(--slate); color: var(--ink); }
+  .btn--primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn--primary:hover { background: var(--accent-ink); border-color: var(--accent-ink); color: #fff; }
+
+  .credrail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem 3.5rem;
+    margin-top: 2.6rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .cred ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.1rem;
+    margin-top: 0.7rem;
+  }
+  .cred li {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    color: var(--ink);
+  }
+
+  .block { padding-top: clamp(3rem, 7vw, 5rem); }
+  .block-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.8rem; }
+  .alllink { text-decoration: none; white-space: nowrap; }
+  .alllink:hover { color: var(--accent-ink); }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.1rem;
+    margin-top: 2.2rem;
+  }
+  .card {
+    position: relative;
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.5rem 1.5rem 2.6rem;
+    text-decoration: none;
+    color: var(--ink);
+    transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--shadow-card); }
+  .card h3 { margin: 0.7rem 0 0.5rem; }
+  .card p { color: var(--slate); font-size: 1rem; }
+  .card-go { position: absolute; bottom: 1.2rem; left: 1.5rem; color: var(--accent); font-size: 1.1rem; }
+
+  .post-list { list-style: none; padding: 0; }
+  .post-list li + li { border-top: 1px solid var(--line); }
+  .post-list a { display: block; padding: 1.5rem 0; text-decoration: none; color: var(--ink); }
+  .post-list a:hover h3 { color: var(--accent-ink); }
+  .pl-meta { display: flex; gap: 1.2rem; margin-bottom: 0.5rem; }
+  .post-list h3 { margin-bottom: 0.35rem; }
+  .post-list p { color: var(--slate); max-width: 68ch; }
+
+  @media (max-width: 560px) {
+    .subhead { max-width: none; }
+  }
+</style>

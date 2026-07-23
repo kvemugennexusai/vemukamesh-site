@@ -1,0 +1,204 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../consts';
+import { sortByDate, formatDate, readMinutes } from '../../utils';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('writing')).sort(sortByDate);
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: {
+      post,
+      newer: posts[i - 1] ?? null, // more recent
+      older: posts[i + 1] ?? null, // less recent
+    },
+  }));
+}
+
+const { post, newer, older } = Astro.props;
+const { Content } = await render(post);
+const mins = readMinutes(post.body);
+const canonical = `/writing/${post.id}/`;
+---
+
+<Base
+  title={post.data.title}
+  description={post.data.description}
+  canonical={canonical}
+  type="article"
+  publishedTime={post.data.pubDate}
+  tags={post.data.tags}
+>
+  <article class="wrap article">
+    <header class="art-head">
+      <div class="meta readout">
+        <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+        <span aria-hidden="true">·</span>
+        <span>{mins} min read</span>
+      </div>
+      <h1>{post.data.title}</h1>
+      <p class="standfirst">{post.data.description}</p>
+      <ul class="tags readout">
+        {post.data.tags.map((t) => <li>{t}</li>)}
+      </ul>
+      <hr class="trace" />
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <footer class="art-foot">
+      <hr class="trace" />
+      {post.data.mediumUrl && (
+        <p class="orig readout">
+          Originally published on
+          <a href={post.data.mediumUrl} rel="noopener" target="_blank">Medium</a>
+        </p>
+      )}
+      <nav class="prevnext" aria-label="More essays">
+        {older ? (
+          <a class="pn pn--prev" href={`/writing/${older.id}/`}>
+            <span class="readout">← Older</span>
+            <span class="pn-title">{older.data.title}</span>
+          </a>
+        ) : <span />}
+        {newer ? (
+          <a class="pn pn--next" href={`/writing/${newer.id}/`}>
+            <span class="readout">Newer →</span>
+            <span class="pn-title">{newer.data.title}</span>
+          </a>
+        ) : <span />}
+      </nav>
+      <p class="backlink"><a href="/writing" class="readout">↩ All writing</a></p>
+    </footer>
+  </article>
+</Base>
+
+<style>
+  .article { padding-top: clamp(2rem, 5vw, 3.5rem); max-width: 760px; }
+  .art-head { margin-bottom: 2.4rem; }
+  .meta { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.1rem; }
+  .art-head h1 { font-size: clamp(2rem, 5.2vw, 3.1rem); margin-bottom: 0.8rem; }
+  .standfirst {
+    font-family: var(--font-display);
+    font-weight: 380;
+    font-size: clamp(1.2rem, 2.6vw, 1.5rem);
+    line-height: 1.35;
+    color: var(--ink-soft);
+    max-width: 40ch;
+  }
+  .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 1.3rem 0 1.6rem; }
+  .tags li { color: var(--accent); }
+  .tags li::before { content: '·'; margin-right: 0.9rem; color: var(--line-strong); }
+  .tags li:first-child::before { content: none; }
+
+  /* ---------- prose: the writing is a core asset ---------- */
+  .prose { font-size: 1.16rem; line-height: 1.72; color: var(--ink-soft); max-width: 68ch; }
+  .prose :global(> * + *) { margin-top: 1.4em; }
+  .prose :global(p) { hyphens: auto; }
+  .prose :global(h2) {
+    font-size: 1.7rem;
+    margin-top: 2.4em;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  .prose :global(h3) { font-size: 1.32rem; margin-top: 2em; color: var(--ink); }
+  .prose :global(h4) {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-top: 2em;
+  }
+  .prose :global(a) { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  .prose :global(strong) { color: var(--ink); font-weight: 640; }
+  .prose :global(em) { font-style: italic; }
+  .prose :global(ul), .prose :global(ol) { padding-left: 1.4em; }
+  .prose :global(li) { margin-top: 0.5em; }
+  .prose :global(li)::marker { color: var(--accent); }
+  .prose :global(blockquote) {
+    border-left: 2px solid var(--accent);
+    padding-left: 1.2em;
+    margin-left: 0;
+    color: var(--slate);
+    font-style: italic;
+  }
+  .prose :global(img) {
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    margin: 2em auto;
+  }
+  .prose :global(img + em) {
+    display: block;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-style: normal;
+    font-size: 0.78rem;
+    letter-spacing: 0.02em;
+    color: var(--slate);
+    margin-top: -1.2em;
+  }
+  .prose :global(figure) { margin: 2em 0; }
+  .prose :global(figcaption) {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--slate);
+    text-align: center;
+    margin-top: 0.6em;
+  }
+  .prose :global(hr) { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+  .prose :global(pre) {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.1em 1.2em;
+    overflow-x: auto;
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+  .prose :global(code) {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+  }
+  .prose :global(:not(pre) > code) {
+    background: var(--accent-wash);
+    padding: 0.1em 0.35em;
+    border-radius: 3px;
+    color: var(--accent-ink);
+  }
+
+  /* ---------- article footer ---------- */
+  .art-foot { margin-top: 3.5rem; }
+  .orig { margin: 1.4rem 0; color: var(--slate); }
+  .orig a { margin-left: 0.4rem; }
+  .prevnext {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.8rem 0;
+  }
+  .pn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--ink);
+    transition: border-color 0.15s;
+  }
+  .pn:hover { border-color: var(--accent); }
+  .pn--next { text-align: right; }
+  .pn-title { font-family: var(--font-display); font-size: 1.02rem; line-height: 1.25; }
+  .backlink { margin-top: 1.5rem; }
+  .backlink a { text-decoration: none; }
+
+  @media (max-width: 560px) {
+    .prevnext { grid-template-columns: 1fr; }
+    .pn--next { text-align: left; }
+  }
+</style>

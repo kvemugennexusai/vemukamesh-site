@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+---
+
+<Base
+  title="About"
+  description="Kamesh Vemu is a senior GTM strategy and operations executive with a silicon engineering foundation — credible in both an architecture review and a board meeting."
+>
+  <section class="wrap about">
+    <p class="readout readout--accent">About</p>
+    <h1>Transistors to term sheets.</h1>
+
+    <div class="body">
+      <p class="lede">
+        Kamesh Vemu is a senior GTM strategy and operations executive who has led go-to-market for
+        cloud and AI platform businesses at VMware, EDB, Salesforce, and DataRobot, with earlier
+        strategy roles at Cummins and McKinsey &amp; Company.
+      </p>
+      <p>
+        At VMware he led GTM strategy for the Cross-Cloud initiative — a $500M+ ARR business spanning
+        enterprise field sales, GSI partners (Accenture, Deloitte, HCL, Kyndryl), and hyperscaler
+        co-sell with AWS, Azure, and GCP. At EDB he built the GTM strategy function for the AI data
+        platform business and led the company's most consequential AI program, EDB Envoy, from
+        concept to enterprise-wide production.
+      </p>
+      <p>
+        His career started on the other side of the stack: nearly a decade as a design engineer at
+        Broadcom/NetLogic, AMD, and Silicon Graphics, including the industry's first 10G Ethernet
+        switch. That engineering foundation is why he can sit credibly in both an architecture review
+        and a board meeting.
+      </p>
+      <p>
+        He holds an MBA from the University of Chicago Booth School of Business and an M.S. in
+        Electrical Engineering &amp; Computer Science from NC State. He lives in Santa Clara,
+        California.
+      </p>
+    </div>
+
+    <hr class="trace" />
+
+    <div class="contact">
+      <div class="c-block">
+        <span class="readout">Contact</span>
+        <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+      </div>
+      <div class="c-block">
+        <span class="readout">LinkedIn</span>
+        <a href={SITE.linkedin} rel="me noopener" target="_blank">linkedin.com/in/kameshvemu</a>
+      </div>
+      <div class="c-block">
+        <span class="readout">Résumé</span>
+        <a href="/resume">View &amp; download →</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .about { padding-top: clamp(2.5rem, 6vw, 4rem); max-width: 780px; }
+  .about h1 { margin: 0.6rem 0 1.8rem; max-width: 16ch; }
+  .body { max-width: 66ch; }
+  .body > * + * { margin-top: 1.3em; }
+  .lede { font-size: 1.25rem; color: var(--ink); font-family: var(--font-display); font-weight: 380; line-height: 1.4; }
+  .body p { color: var(--ink-soft); font-size: 1.12rem; }
+  .trace { margin: 3rem 0 2rem; }
+  .contact { display: flex; flex-wrap: wrap; gap: 2rem 3.5rem; }
+  .c-block { display: flex; flex-direction: column; gap: 0.5rem; }
+  .c-block a { font-family: var(--font-display); font-size: 1.1rem; text-decoration: none; }
+  .c-block a:hover { color: var(--accent-ink); }
+</style>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#14181c"/>
+  <!-- trace grid accents -->
+  <g stroke="#262c33" stroke-width="1">
+    <line x1="80" y1="120" x2="1120" y2="120"/>
+    <line x1="80" y1="510" x2="1120" y2="510"/>
+  </g>
+  <g fill="none" stroke="#0f6e78" stroke-width="2.5" opacity="0.55">
+    <path d="M1000 130 L1000 200 L1060 200 L1060 270"/>
+    <path d="M1060 130 L1120 130"/>
+  </g>
+  <circle cx="1000" cy="130" r="5" fill="#3bbcc6"/>
+  <circle cx="1060" cy="270" r="5" fill="#3bbcc6"/>
+
+  <text x="80" y="95" fill="#3bbcc6" font-family="'IBM Plex Mono', monospace" font-size="24" letter-spacing="6">GTM STRATEGY · CLOUD &amp; AI PLATFORMS</text>
+  <text x="76" y="330" fill="#f5f4f1" font-family="Georgia, 'Times New Roman', serif" font-size="128" font-weight="600">Kamesh Vemu</text>
+  <text x="80" y="410" fill="#cfd3d8" font-family="Georgia, serif" font-size="42">GTM strategy executive. Engineer first.</text>
+  <text x="80" y="565" fill="#9aa3ad" font-family="'IBM Plex Mono', monospace" font-size="22" letter-spacing="3">VMware · EDB · Salesforce · McKinsey — Broadcom · AMD</text>
+</svg>

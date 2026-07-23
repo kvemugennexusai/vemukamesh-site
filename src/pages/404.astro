@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Not found — 404" description="This page could not be found.">
+  <section class="wrap nf">
+    <p class="readout readout--accent">Error 0x404</p>
+    <h1>Signal lost.</h1>
+    <p class="lede">That page isn't on this board. Let's route you back.</p>
+    <div class="links">
+      <a class="btn btn--primary" href="/">Home</a>
+      <a class="btn" href="/writing">Writing</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf { padding: clamp(4rem, 12vw, 8rem) 0; max-width: 60ch; text-align: center; margin-inline: auto; }
+  .nf h1 { margin: 0.8rem 0; }
+  .lede { color: var(--ink-soft); font-size: 1.15rem; }
+  .links { display: flex; gap: 0.8rem; justify-content: center; margin-top: 2rem; }
+  .btn {
+    font-family: var(--font-mono); font-size: 0.78rem; font-weight: 500;
+    letter-spacing: 0.06em; text-transform: uppercase; padding: 0.7rem 1.25rem;
+    border: 1px solid var(--line-strong); border-radius: var(--radius);
+    color: var(--ink); text-decoration: none;
+  }
+  .btn:hover { border-color: var(--slate); }
+  .btn--primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn--primary:hover { background: var(--accent-ink); border-color: var(--accent-ink); }
+</style>

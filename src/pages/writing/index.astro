@@ -1,0 +1,71 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { sortByDate, formatDate, readMinutes } from '../../utils';
+
+const posts = (await getCollection('writing')).sort(sortByDate);
+const allTags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
+---
+
+<Base
+  title="Writing"
+  description="Essays on enterprise GTM strategy, AI platforms, partnerships, and edge-to-data-center systems by Kamesh Vemu."
+>
+  <section class="wrap head">
+    <p class="readout readout--accent">{posts.length} essays</p>
+    <h1>Writing</h1>
+    <p class="lede">
+      Field notes from the strategy–engineering interface — enterprise GTM, AI platforms and
+      partnerships, and a hands-on edge-to-data-center systems series.
+    </p>
+    <ul class="taglist readout" aria-label="Topics covered">
+      {allTags.map((t) => <li>{t}</li>)}
+    </ul>
+  </section>
+
+  <section class="wrap">
+    <hr class="trace" />
+    <ol class="posts">
+      {posts.map((p) => (
+        <li>
+          <a href={`/writing/${p.id}/`}>
+            <div class="meta readout">
+              <time datetime={p.data.pubDate.toISOString()}>{formatDate(p.data.pubDate)}</time>
+              <span aria-hidden="true">·</span>
+              <span>{readMinutes(p.body)} min read</span>
+            </div>
+            <h2>{p.data.title}</h2>
+            <p class="desc">{p.data.description}</p>
+            <ul class="tags readout" aria-hidden="true">
+              {p.data.tags.map((t) => <li>{t}</li>)}
+            </ul>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Base>
+
+<style>
+  .head { padding-top: clamp(2.5rem, 6vw, 4rem); }
+  .head h1 { margin: 0.6rem 0 0.8rem; }
+  .lede { max-width: 60ch; color: var(--ink-soft); font-size: 1.15rem; }
+  .taglist { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.1rem; margin-top: 1.5rem; }
+
+  .posts { list-style: none; padding: 0; margin: 0; counter-reset: none; }
+  .posts li + li { border-top: 1px solid var(--line); }
+  .posts a {
+    display: block;
+    padding: 1.9rem 0;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .posts a:hover h2 { color: var(--accent-ink); }
+  .meta { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.6rem; }
+  .posts h2 { font-size: clamp(1.35rem, 3vw, 1.7rem); margin-bottom: 0.5rem; max-width: 30ch; }
+  .desc { color: var(--slate); max-width: 68ch; font-size: 1.08rem; }
+  .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin-top: 0.9rem; }
+  .tags li { color: var(--accent); }
+  .tags li::before { content: '·'; margin-right: 0.9rem; color: var(--line-strong); }
+  .tags li:first-child::before { content: none; }
+</style>

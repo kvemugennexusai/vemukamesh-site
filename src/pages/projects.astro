@@ -1,0 +1,117 @@
+---
+import Base from '../layouts/Base.astro';
+
+const projects = [
+  {
+    name: 'EDB Envoy — Agentic RAG in Production',
+    org: 'EDB',
+    period: '2024–2025',
+    metrics: ['30% deflection ↑', '25% faster resolution', '6 months'],
+    body: `Led EDB's most consequential strategic program: a production agentic RAG system taken from concept to enterprise-wide deployment. Owned GTM strategy, field enablement, partner integration, and outcome accountability. Delivered a 30% deflection improvement and 25% reduction in time-to-resolution within six months.`,
+  },
+  {
+    name: 'VMware Cross-Cloud — $500M+ ARR Platform GTM',
+    org: 'VMware',
+    period: '2020–2024',
+    metrics: ['$500M+ ARR', '$250M in 8 months', '25% CAGR', '500+ accounts'],
+    body: `Led GTM strategy for VMware's Cross-Cloud cloud and AI platform initiative across field sales, indirect, GSI, and hyperscaler co-sell channels. Architected the GTM blueprint — programs, sequencing, financial rationale — and drove the business to $250M ARR in 8 months at 25% CAGR across 500+ strategic accounts, through the SaaS transformation and the Broadcom acquisition. Four "At Our Best" leadership awards.`,
+  },
+  {
+    name: 'Salesforce Business Value Platform',
+    org: 'Salesforce',
+    period: '2017–2019',
+    metrics: ['ROI frameworks', 'Win-rate ↑'],
+    body: `Built the ROI frameworks, Business Capability Value Maps, and commercial narrative tools supporting enterprise sales cycles for the Chief Customer Officer organization — improving win rates on platform deals across Sales, Service, and Marketing Cloud accounts.`,
+  },
+  {
+    name: 'Industrial IoT & AI Platform — $0.5B Growth Initiative',
+    org: 'Cummins',
+    period: '2013–2017',
+    metrics: ['$0.5B initiative', '$50M+ partnerships'],
+    body: `Led GTM strategy and commercial model design for Cummins' Industrial IoT and AI platform business — a net-new recurring-revenue initiative. Led the BCG Digital Ventures engagement and originated and closed two strategic technology partnerships totaling $50M+.`,
+  },
+  {
+    name: 'First 10G Ethernet Switch',
+    org: 'Broadcom/NetLogic',
+    period: '2000s',
+    metrics: ['Industry first', 'x86 @ AMD'],
+    body: `Senior design engineer on the industry's first 10G Ethernet switch; earlier, high-performance x86 microprocessor design at AMD. The technical foundation behind everything above.`,
+  },
+];
+---
+
+<Base
+  title="Projects"
+  description="Selected case studies from Kamesh Vemu's career in enterprise GTM strategy — from $500M+ ARR platform GTM to the industry's first 10G Ethernet switch."
+>
+  <section class="wrap head">
+    <p class="readout readout--accent">Selected work</p>
+    <h1>Projects</h1>
+    <p class="lede">
+      A career measured in commercial outcomes — from platform GTM at scale to production AI, back
+      to the silicon foundation underneath it all.
+    </p>
+  </section>
+
+  <section class="wrap">
+    <hr class="trace" />
+    <div class="projects">
+      {projects.map((p) => (
+        <article class="proj">
+          <div class="proj-side">
+            <span class="readout readout--accent">{p.org}</span>
+            <span class="readout period">{p.period}</span>
+          </div>
+          <div class="proj-main">
+            <h2>{p.name}</h2>
+            <ul class="metrics readout" aria-label="Key outcomes">
+              {p.metrics.map((m) => <li>{m}</li>)}
+            </ul>
+            <p>{p.body}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .head { padding-top: clamp(2.5rem, 6vw, 4rem); }
+  .head h1 { margin: 0.6rem 0 0.8rem; }
+  .lede { max-width: 58ch; color: var(--ink-soft); font-size: 1.15rem; }
+
+  .projects { list-style: none; }
+  .proj {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 2rem;
+    padding: 2.4rem 0;
+  }
+  .proj + .proj { border-top: 1px solid var(--line); }
+  .proj-side { display: flex; flex-direction: column; gap: 0.5rem; }
+  .period { color: var(--slate); }
+  .proj-main h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); margin-bottom: 1rem; }
+  .metrics {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.2rem;
+  }
+  .metrics li {
+    background: var(--accent-wash);
+    color: var(--accent-ink);
+    border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+    border-radius: var(--radius);
+    padding: 0.28rem 0.65rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+  }
+  .proj-main p { color: var(--ink-soft); max-width: 66ch; font-size: 1.08rem; }
+
+  @media (max-width: 680px) {
+    .proj { grid-template-columns: 1fr; gap: 0.9rem; }
+    .proj-side { flex-direction: row; gap: 1.2rem; align-items: baseline; }
+  }
+</style>

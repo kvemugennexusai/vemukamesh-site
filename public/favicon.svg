@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="13" fill="#14181c"/>
+  <!-- silicon trace + node -->
+  <path d="M14 46 L14 18 M14 32 L26 18 M14 32 L26 46" fill="none" stroke="#f5f4f1" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 18 L44 46 L50 18" fill="none" stroke="#0f6e78" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="46" r="3.4" fill="#0f6e78"/>
+</svg>
