@@ -9,7 +9,7 @@ mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-part-2-off
 
 In this I focus on Offering Design using first principles — a role that is typically managed by Product Managers and/or Strategy teams. For the purpose illustration lets assume the offering design is within a large B2B SaaS enterprise with multiple products at various levels of enterprise maturity. The framework discussed below will be applicable for large and medium sized companies.
 
-#### Guiding Principles
+## Guiding Principles
 
 Before we think about an offering design, it is important to set some guideposts for the design process. A Customer Success (CS) Offering will need to meet below criterion:
 
@@ -19,7 +19,7 @@ Before we think about an offering design, it is important to set some guideposts
 -   **Comprehensive** — Should include all elements necessary for a customer to work towards value realization. Monetized Success will be an additional spend for customers on top of license/subscription costs, as such multiple spend elements cannot be added.
 -   **Accelerate Value Realization —** Significant improvement in value realization as compared to the absence of.
 
-#### PREWORK: Customer Segmentation (Install Base Analysis)
+## PREWORK: Customer Segmentation (Install Base Analysis)
 
 As a first step it is important to analyze the current customers, their install base across various products, as well as likely propensity to increase their spend with the B2B SaaS vendors technologies. The goal is to understand the install base, day to day challenges, consumption plans and develop a perspective of what all needs they have through the customer journey. However most companies would come up with a segmentation based on install base along below lines:
 
@@ -27,7 +27,7 @@ As a first step it is important to analyze the current customers, their install 
 -   Brownfield — Medium sized customer with extensive deployment in 1 or 2 products, however limited installation in other products. High proficiency and customer maturity with one product within a single business unit.
 -   Greenfield/Brownfield — Small customer with single products installed. These are potentially just past pilot phase or a bit ahead in terms of adoption with plenty of adoption needed for value realization.
 
-#### STEP 1 : Customer Journey Mapping
+## STEP 1 : Customer Journey Mapping
 
 The first step is to identify/document/align on the customer journey that they expect customers to go through. Often the journey would start early in the pre-sale cycle where customers describe their intended business outcome (Revenue increase, Cost reduction, Agile Product Development etc.), sign the agreement for a license/subscription. The sales message clearly aligns with the articulated customer outcomes and value.
 
@@ -35,13 +35,13 @@ Post-Sale the various stages of a customer go through activation, onboarding, ad
 
 Yet another consideration is to review the customer journey keeping in mind the 3 customer segments we discussed earlier. Using 80/20 rule we should be able to develop a single journey map with high level guideposts.
 
-#### STEP 2: Customer Needs Analysis
+## STEP 2: Customer Needs Analysis
 
 As a necessary second step, we need to identify all the typical customer needs that align with the journey maps in STEP 1. This is an exhaustive process that will differ by product and the customer segment (see 3 segments above). For most SaaS products customers need help with Onboarding, Adoption, Implementation , Software Guidance, Training & Enablement for their users and finally operational metrics/dashboards to track usage and continued progress.
 
 Here is an important rule — **Needs dont necessarily change**, what changes is how it is met, either through hi-touch resources, scaled services or self-service/DIY approach. The monetized customer success offering is an opportunity to identify these needs, package them into an offer and deliver the need through a contractual commitment. Now that we have a list of customer needs and a journey map, it is important to construct a mapping of needs vs offering components.
 
-#### STEP 3: Align Customer Needs with Portfolio
+## STEP 3: Align Customer Needs with Portfolio
 
 As a general rule customer needs can be met by various avenues — customer teams ((analysts, IT admins, developers), system integrators (partners) or self-service digital automation. The most common portolio elements in a Customer context are:
 
@@ -53,13 +53,13 @@ As a general rule customer needs can be met by various avenues — customer 
 
 All of the above will need to be delivered with a **digital experience**, either in-product or through a dedicated customer experience portal. For large companies that have multiple products, it is not feasible to have different disjointed digital experiences, hence the prefered approach is to have a separate portal for a single pane of glass view across customers install base. At this point we likely have a view for the package that comprises the Monetized Success offering. It is necessary to now put the customer hat on and test the design.
 
-#### STEP 4: Streamlining portfolio of offerings
+## STEP 4: Streamlining portfolio of offerings
 
 Lets review the GTM experience for the end customer. As part of the license/subscription purchase customers typically combine the services, success offerings they need as one large purchase (keeping in line with their procurement calendars).
 
 Sales team would need to position offerings within the context of the larger deal. A bloated portfolio of offerings with Support, Services, Monetized Customer Success, Adoption Services, Technical ADoption Managers etc. can be extremely challenging. It is the role of the strategy/product management team to define non-overlapping differentiated offerings that customers can clearly see the value as well as articulate the value proposition.
 
-#### STEP 5: Customer Validation through Pilot Testing & Iteration
+## STEP 5: Customer Validation through Pilot Testing & Iteration
 
 Mike Tyson once said “Everyone has a plan: until they get punched in the face” . While significant organizational energy is spent in constructing offerings that align with customer segments, their journey and the needs the reality is that customers have a perspective that is not often reflected in the final product. A pilot phase is a necessary and vital component of the offering development phase.
 
@@ -67,4 +67,4 @@ Ideally the pilot customers are friendly personas, willing to take the offering 
 
 At this stage we have not priced the product. There are significant strategic choices to be handled before fixing a price tag — principal among them are the cost of service model, Resource allocation model, Capacity/Demand model, Economic Value to customer analysis etc., In this next blog I will discuss them in detail.
 
-#### (Coming in Part 3: Pricing, GTM design and Launch)
+## (Coming in Part 3: Pricing, GTM design and Launch)

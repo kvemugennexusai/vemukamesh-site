@@ -9,14 +9,14 @@ mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-developer-desktop
 
 *(Disclaimer: The views in this article are my own and NOT generated or influenced by my current or past employers. Some of these have been evolving thoughts as industry matures while others are personal familiarity)*
 
-### Architectural Overview: Apple M4 Max Unified Memory
+## Architectural Overview: Apple M4 Max Unified Memory
 
 ![](/writing/images/1_9nkt9wqNuCauFiJHo6vLMw.png)
 
 ![Platform Snapshot](/writing/images/1_0CYWkNKTQDiaclRI4BAiVw.png)
 *Platform Snapshot*
 
-#### **Single-User Baseline: All Three Runtimes Are Fast**
+### **Single-User Baseline: All Three Runtimes Are Fast**
 
 Before concurrent testing, a single-user baseline across all three runtimes on the same model and same prompt. All three deliver interactive-speed inference for a single user. llama.cpp has the lowest TTFT by far — 8ms vs Ollama’s 72ms — because it skips the HTTP abstraction layer and implements Flash Attention directly. MLX is slightly slower because the 4-bit quantization trades a small throughput penalty for a much smaller memory footprint (~2GB vs ~6GB at full precision).
 
@@ -24,7 +24,7 @@ The single-user story is not where the runtimes diverge. That happens under load
 
 ![](/writing/images/1_A9NaDaMaZyNHdSJcow3RJg.png)
 
-#### How Each Runtime Handles Concurrent Requests
+### How Each Runtime Handles Concurrent Requests
 
 ![](/writing/images/1_-eoEGzY0pDfvGOZCCyWXPg.png)
 
@@ -40,7 +40,7 @@ Ollama on Apple Silicon processes one inference request at a time. Additional re
 
 **The TTFT pattern:** TTFT scales almost exactly linearly with user count — user 8 waits for 7 complete prior generations (~5,000ms). The data confirms pure serialization with no batching of any kind.
 
-#### **llama.cpp: The 4-Slot Ceiling**
+### **llama.cpp: The 4-Slot Ceiling**
 
 llama.cpp server pre-allocates KV cache for 4 concurrent sessions at startup. The startup log shows exactly what is happening:
 
@@ -78,46 +78,46 @@ vLLM requires CUDA. Apple Silicon uses Metal. There is no vLLM MPS backend, no c
 
 **Implications for AI Infrastructure Strategy**
 
-### 1\. Mac Studio is a 1-to-4 user serving platform — and that is fine
+## 1\. Mac Studio is a 1-to-4 user serving platform — and that is fine
 
 At 1–4 users, llama.cpp on Mac Studio delivers real concurrent inference at 162–219 tok/s with sub-25ms TTFT. For a small founding team using a shared local LLM for development assistance, code review, and document drafting, this is production-ready and requires no additional infrastructure.
 
 The constraint becomes real at 5+ users. At that scale, queuing dominates, TTFT becomes unacceptable for interactive use, and the right architectural response is moving multi-user serving to a tier designed for it — not trying to force more concurrency from a workstation-class device.
 
-### 2\. Runtime selection depends entirely on user count
+## 2\. Runtime selection depends entirely on user count
 
 -   1 user, developer workflow: any runtime. llama.cpp has the lowest TTFT, MLX is best for programmatic experimentation, Ollama is easiest to operate day-to-day.
 -   2–4 users, small team: llama.cpp with 4 slots. Real parallelism, sub-25ms TTFT to the ceiling.
 -   Fine-tuning and model experiments: MLX. Native Metal optimization outperforms CUDA-portable solutions for single-process training workloads on Apple Silicon.
 -   5+ concurrent users: Mac Studio is the wrong tier. The conversation is about architecture, not runtime selection.
 
-### 3\. The MPS gap will take time to close
+## 3\. The MPS gap will take time to close
 
 Several open-source projects are attempting vLLM MPS support. The timeline is uncertain but a reasonable estimate for production-quality PagedAttention on Metal is 18–24 months. Teams building Apple Silicon AI serving infrastructure today should architect around this constraint rather than waiting for it to resolve.
 
 The practical implication: design your serving architecture with a tier boundary between Mac Studio (retrieval, embedding, small-team inference) and a CUDA-capable tier (multi-user LLM serving). The OpenAI-compatible API is the right interface between tiers — applications can switch backends without code changes.
 
-### 4\. The crash is content, not a failure
+## 4\. The crash is content, not a failure
 
 The MLX segfault under concurrent load is one of the most honest findings in this series. It tells you something that no benchmark number can: the architectural boundary where this tool stops being appropriate. Finding that boundary through a controlled test is better than finding it when a production application serves its tenth simultaneous user and silently crashes.
 
 Documentation of failure modes — Ollama’s serial queue, llama.cpp’s slot ceiling, MLX’s thread safety — is as valuable for infrastructure planning as the throughput numbers. Enterprise AI infrastructure strategy requires knowing where each tier breaks, not just where it peaks.
 
-### Typical Industry Scenarios
+## Typical Industry Scenarios
 
-#### 2–4 person founding team
+### 2–4 person founding team
 
 A small AI startup where all founders use a shared Mac Studio for LLM assistance. llama.cpp with 4 slots handles simultaneous use during sprint planning, code review, and document drafting. Sub-25ms TTFT makes interaction feel instant. This is the ideal use case — the slot ceiling never matters because the team size stays within it.
 
-#### 10-person engineering organization
+### 10-person engineering organization
 
 At peak usage during standup and code review sprints, 6–8 engineers hit the shared Mac Studio simultaneously. Users 5–8 experience 2–4 second TTFT degradation as they wait for llama.cpp slots to free. This team either needs a second Mac Studio, increased slot count (trading memory headroom), or a dedicated inference server for the multi-user tier.
 
-#### Batch document processing pipeline
+### Batch document processing pipeline
 
 A legal or compliance team processing documents offline for sensitivity classification and summarization. Sequential batch processing — one document at a time through a queue — makes Ollama or llama.cpp equally suitable. The Mac Studio’s throughput (141+ tok/s) processes a 500-token document summary in 3 seconds, workable for overnight batch jobs without any concurrency requirement.
 
-#### Customer-facing AI feature at scale
+### Customer-facing AI feature at scale
 
 A SaaS product serving 20+ simultaneous end users through an AI feature. Mac Studio is the wrong tier. No runtime choice on Apple Silicon serves 20 concurrent users with acceptable latency today. The right architecture is a dedicated GPU inference server — DGX Spark for on-premises requirements, cloud GPU for cloud-first teams — with Mac Studio remaining in the development and testing role.
 

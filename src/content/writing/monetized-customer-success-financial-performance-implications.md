@@ -7,7 +7,7 @@ mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-financial-
 ---
 As a continuation of the Monetized Customer Success series, it is helpful to think about financial performance of success offers just like any other products. There are typical measures that determine the business viability of the offer that affect the offer design, primary components that are part of the offering and price adjustments. There are also GTM questions that are typically answered on a continuous basis to ensure the offering achieves the business goals of the company. In this article I try to lay out a few considerations that will need a Product Manager to strategically think through and work with Finance, Sales Ops and GTM teams.
 
-#### Potential Revenue Analysis
+## Potential Revenue Analysis
 
 One of the first questions to consider is what is the revenue potential for this offering. While some argue in get started and make progress along the way, I believe in assessing this upfront. The potential revenue size (both potential and leadership expectation) are important considerations that will determine some GTM strategic choices.
 
@@ -26,7 +26,7 @@ A quick analysis can show how attach rate and offer price as a % of avg deal siz
 
 While the variations of this analysis are required for existing customers (focused on install base) and each company looking to build success offerings or new offers, the fundamental structure is worth looking into as we evaluate various options and key GTM decisions to be made.
 
-#### GTM Consideration #1: Mandatory Attach or Not
+## GTM Consideration #1: Mandatory Attach or Not
 
 One of the first questions to be answered from a GTM perspective is should we mandatory attach CS Offers into each license/SaaS/Sub deal OR sell into each deal (either through services or license sales teams). Creating a **mandatory attach reduces cost of sale with a likely impact on Win Rate.** However this is the best way to achieve a higher revenue. Selling into each deal individually can be increase cost of sale while increasing Win Rate.
 
@@ -34,7 +34,7 @@ Sales Segmentation also plays a role in this — specifically the Global, La
 
 A final consideration is the intended goal of driving revenue — if the expectation is to have a large revenue growth from CS Offers, it needs to come by mandatory attach. Often a good hedge is to have a 3–5 year time horizon and play the ARR increase game with new customers adding to the existing CS offer customer revenue.
 
-#### GTM Consideration #2: Dedicated Sales team
+## GTM Consideration #2: Dedicated Sales team
 
 Yet another consideration is whether to add a dedicated Sales team for CS offerings or rely on services sales and/or license sales teams. In larger organizations like Salesforce, there is a broad portfolio of offerings that are being positioned at any given time — it can become challenging to create dedicated sales teams (Case against dedicated sales), on the flip side complex new offers are challenging for sales team (Case for dedicated sales).
 
@@ -42,7 +42,7 @@ The cost of sale matters as well, selling a CS offer worth $10K requires a diffe
 
 Digital Sales is another avenue where a high degree of automation can help drive a high volume of sales that are typically smaller deal sizes.
 
-#### GTM Consideration #3: Fixed vs Variable Pricing
+## GTM Consideration #3: Fixed vs Variable Pricing
 
 One of the pricing considerations that multiple B2B SaaS companies seem to face is variable-fee vs fixed-fee pricing. There are benefits to both and depend upon the maturity of order taking systems, tools, methodologies etc.
 
@@ -50,7 +50,7 @@ A fixed-fee is typically a fixed entitlement SKU that can withstand a certain le
 
 On the systems side, a fixed-fee is ease to price, articulate value and discuss with customers that are typically of limited budget. CRM systems need to be capable enough to calculate the price with all the challenges of selling.
 
-#### GTM Consideration #4: Acceptable Margins
+## GTM Consideration #4: Acceptable Margins
 
 Most CS offers and professional services can be dilutive to License revenues. Hence the margin discussions is very important to most CS offers. Starting with the cost of delivery model there are a few levers that can improve the profit margin of the success offering.
 
@@ -60,7 +60,7 @@ Most CS offers and professional services can be dilutive to License revenues. He
 -   **Low-Cost Geographies for Hi/Medium Touch Services** — Most CS Offerings almost always include a portolio of accelerators, professional services etc. Most organizations leverage low cost geographies for delivering these activities, this can significantly bring down the costs of delivery.
 -   **Pooling of Resources** — Yet another lever is pooling of resources rather than providing Named resources. Instead of customer X always talking to a CSM Y, pooling the CSMs frees up the capacity with all the operational benefits of pooled resources like downtime management, staffing to average capacity (instead of peak etc.).
 
-#### Enterprise Benefits (Revenue + License Expansion + Coverage)
+## Enterprise Benefits (Revenue + License Expansion + Coverage)
 
 A final thing to touch upon is the value of CS offers to any organization. The Benefits from monetized CS Offers is not just the direct revenue but an ability to keep track of ever changing business outcomes which in turn translates into opportunity to cross/up-sell, identify new expansion opportunities for licenses, subscription, services.
 

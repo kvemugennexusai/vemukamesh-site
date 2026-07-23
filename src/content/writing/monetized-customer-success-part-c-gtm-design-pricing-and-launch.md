@@ -9,7 +9,7 @@ mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-part-c-gtm
 
 With a Success Offering designed, next steps are the Pricing Strategy, and the GTM design that brings the monetized success offering to the end customers. For the purpose of this blog assume, the package of success offering is clearly defined with well-defined sub-components. Here is where delivery assumptions become vital. While most companies separate sales and delivery functions, the customer sees them as one company. So it necessary to develop a good perspective of how the offering will be delivered to the end customer — i.e., resources required for different types of customers, staffing plan as customer start buying the offering and are onboarded, longer term planning, coverage across geos, products etc. An important step is to construct a model.
 
-#### “Cost of Service”, Demand and Capacity Models
+## “Cost of Service”, Demand and Capacity Models
 
 A customer success offering in most enterprise SaaS companies include Customer Support, Hi-Touch Resources (CSMs, Architects, TAMs), Adoption Services and Learning portfolio as sub-components. Each of these teams needs to develop a strong view of activities they will support, hours/week the activities will likely take, resource requirements aligned with the activities, and staffing plan to support the likely demand for the success offering. Baked into this should be the flex-capacity planning, allowing for some flexibility in delivery. Finance teams can help in this regard by helping create a **“cost of service” model** that shows the resources/FTEs required to support different customer types: Large, Medium and Small customers.
 
@@ -17,13 +17,13 @@ The “Cost of Service Delivery” model feeds into pricing. Cost of delivery + 
 
 Yet another input into this model is the “Demand/Capacity” model. As the offering ramps up it is important to have a customer demand model with some variance. Sensitivity analyses can show the impact on higher or lower than expected demand and its impact on team staffing requirements, margins etc — all in the interest of planning ahead. As the actuals vary from the assumptions finance and Delivery teams can help course correct planning effort and adjust the model.
 
-#### Strategic Choice: Cost Transparency or Outcome Alignment
+## Strategic Choice: Cost Transparency or Outcome Alignment
 
 One of the debates that rears it head with customer success, services and other offerings is the level of transparency to customers. Historically almost all pricing has had its origin in Time & Material pricing, you buy **x hrs** of an individual and the **cost/hr** of the individual is dictated by the skill level. If the customers are buying a customer success offering, they are entitled to know exactly “what” they are buying. However at a first-level customers do not care how many resources are behind a success offering. However a success offering is not a resource — it is an **outcome orientation**. The **outcome they receive is faster time to value, accelerated and guaranteed value realization** all of which do not fit into the time & material calculations.
 
 Services sales team that supports these sales balance professional services are familiar with time & material and resource-centric pricing. So developing an **outcome focused value messaging** requires significant organizational change management. Services sales have to be enabled with training, examples and methodologies on selling outcome orientation. Once we establish that **pricing will not be dictated by resources and/or time spent but instead on outcomes**, pricing can leverage traditional pricing methodologies.
 
-#### Pricing Strategies — a perspective
+## Pricing Strategies — a perspective
 
 Traditional pricing strategies need to be adjusted for a few realities for success offering.
 
@@ -35,7 +35,7 @@ Since there is no alternative to a vendor offered Monetized Success Offering the
 
 Before we talk pricing, an important discussion is what is the incremental value delivered by success offering.
 
-#### “Economic Value” of Success Offerings
+## “Economic Value” of Success Offerings
 
 Most success offerings provide a few elements within the package — Customer Support, Hi-Touch Resources (CSMs, Architects, TAMs), Adoption Services and Learning portfolio etc. By orchestrating all these resources with an internal operating model across the customer journey, the delivery teams can work seamlessly together so customers get the best possible outcome. The economic value of this “Orchestration” activity offers significant economic value to end customers. As a general rule of thumb vendors are allowed to **capture anywhere from 25% to 10% of the economic value being created** by a monetized success offering.
 
@@ -47,7 +47,7 @@ Lets see some potential benefit levers:
 
 The biggest economic benefit to customers is the operating model wherein all these resources will come together in well-orchestrated scenarios. It is important to be able to quantify this benefit for the end customer in real terms. Typically large offerings need CIO, CFO approvals and the intense scrutiny from procurement teams and various decision makers requires a clear ROI, NPV model. Yet another consideration is the relative price compared to other offerings in the services portfolio, e.g., TAMs, Support, Professional Services SKUs.
 
-#### GTM Design Considerations
+## GTM Design Considerations
 
 From GTM perspective it is a good discussion about what is the goal of the Success Offering.
 
@@ -59,7 +59,7 @@ An important analysis that helps with customer perspectives is customer share of
 
 Discounting is challenging, yet necessary means to calibrate the price to customer willingness to pay, sales feedback and the size of the sale. As such companies take different approaches to offer discounts. Success Offerings are not immune to this phenomenon. There is broader discussion on how to set up enough friction in the sales process to ensure discounting does not become a defacto. More about this in the next post.
 
-#### Launch considerations
+## Launch considerations
 
 As the final success offering, pricing and packaging starts taking shape, there are some choices in terms of releasing the offering to the broader customer base.
 
@@ -67,4 +67,4 @@ A phased release with a pilot geography where the offering if launched, customer
 
 As the offering goes live (General Availability or GA), the operational elements start taking precedence. Crucial importance in this phase is Delivery Models, Rhythm of Business Management, Customer Engagements at Scale, Coverage Models etc. In this next blog I will discuss operationalizing the offer in detail.
 
-### (Coming in Part 4: Operationalizing — Delivery, Scaling and Rhythm of Business)
+## (Coming in Part 4: Operationalizing — Delivery, Scaling and Rhythm of Business)

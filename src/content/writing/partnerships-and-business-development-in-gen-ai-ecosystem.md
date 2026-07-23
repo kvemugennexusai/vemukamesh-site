@@ -11,7 +11,7 @@ I have had a lot of conversations recently about Partnership and Business Develo
 
 First to ground the discussion, lets discuss the gen AI stack as a way to understand the complexity we are dealing with.
 
-### Gen AI Ecosystem and Modern AI Stack
+## Gen AI Ecosystem and Modern AI Stack
 
 The Gen AI ecosystem, characterized by its multi-layered complexity, spans from foundational IT infrastructure providers, data management/Vector DataBases , Orchestration and Management layers and finally the application layers that manage Observability, Model governance etc. A lot of these are new frameworks and paradigms that have emerged fairly recently (Transformers et al) and seek ecosystem growth to establish themselves as de factor frameworks in the fast emerging gen AI lifecycle.
 
@@ -27,13 +27,13 @@ The model deployment and orchestration layer includes companies like LangChain, 
 
 At this point, it is worth mentioning that this view is not static but incredibly dynamic. Most gen AI companies are looking to further integrate with creation of complementary technologies. For e.g., Langchain is now a commercial entity so they are moving beyond just orchestration framework to provide AI agent governance tools etc. Cohere has made significant strides beyond VectorDB of choice.
 
-### Partnership and Business Development archetypes
+## Partnership and Business Development archetypes
 
 As we look at the modern AI stack above, the primary focus is on technology partnerships where 2 or more partners can bring together complementary technologies and deliver a more complete or a fully complete solution that drives business value to the end customer. For example Pinecone, one of the industry leaders in Vector Databases, a key technology is actively looking to partner with various Multi-Cloud and Data Warehouse vendors to create a better value proposition for end customers. However to build a product and deliver a business outcomes for end customers, there are a lot more partnerships that are needed.
 
 These fall into 3 main types: “Build Together”, “Co-Marketing/Co-Sell Together”, “Drive Consumption Together”. For the purpose of this discussion I am leaving out the Resellers, VARs, Distributors ecosystem (the so-called “channel”) out of this article. That is a very complex system with intensive margin pressures.
 
-### A. “Build Together” Model
+## A. “Build Together” Model
 
 The “Build Together” model in the Gen AI ecosystem epitomizes the essence of strategic collaboration, where companies unite to leverage their respective strengths, create innovative solutions, and construct integrated workflows. This model is particularly effective in developing vertical solutions tailored to specific industry needs.
 
@@ -52,7 +52,7 @@ The Go-To-Market (GTM) Manager evaluates market fit, pricing, and aligns sales s
 
 Supporting these core functions, Corporate Strategy ensures alignment with broader business goals, while Training & Enablement staff ensure all field personnel are enabled on the partnership value proposition. Financial analysts complete the picture by assessing the economic impact of the collaboration, ensuring the partnership’s financial health and sustainability. Together, these roles integrate to enhance product value, drive market adoption, and contribute to ecosystem growth.
 
-### B. “Marketing/Sell Together” Model
+## B. “Marketing/Sell Together” Model
 
 The “Market & Sell Together” model in the Gen AI ecosystem involves strategic collaboration between companies to amplify their marketing and sales efforts. This model encompasses various facets like pricing and packaging, co-selling models, and joint go-to-market (GTM) strategies, each tailored to harness the collective strengths of partnering entities.
 
@@ -76,7 +76,7 @@ Sales Training & Enablement staff ensure all field personnel are enabled on the 
 
 In conclusion, the “Market & Sell Together” model demands a nuanced approach to pricing, packaging, and selling, with a strong emphasis on collaboration and strategic alignment to overcome challenges and capitalize on the combined market strengths.
 
-### C: “Drive Consumption Together” Model
+## C: “Drive Consumption Together” Model
 
 According to IDC, the global spending on generative AI (GenAI) solutions is projected to reach $143 billion by 2027. Gartner predicts that by 2026, over 80% of enterprises will have utilized generative AI applications. The primary challenge being addressed here is the lack of industry capability in building and operationalizing LLMs, shortage of trained individuals across these new gen AI technologies like Langchain, Vector DBs and building end to end applications. To address this demand, there is a need for human capital — either in-house or through partners.
 
@@ -96,10 +96,10 @@ GTM teams develop and execute strategies to market and sell these services, crea
 
 Meanwhile, roles like Corporate Strategists, Technical Integration Specialists, and Customer Success Managers provide overarching guidance, ensure seamless technology integration, and foster customer engagement and satisfaction, collectively driving the consumption and success of the partnered AI solutions.
 
-### Organizing a Partnerships and Business Development team
+## Organizing a Partnerships and Business Development team
 
 Organizing a Partnerships and Business Development team in the generative AI industry requires a cohesive strategy that aligns product offerings, sales, and marketing efforts towards common goals. Product alignment ensures that partnerships are in sync with the product’s roadmap, leveraging AI capabilities to meet market needs. Sales and marketing alignment involves coordinating strategies to promote and sell the AI solutions effectively, ensuring unified messaging and market approach. Key to this organization is defining clear measures of success, such as revenue impact, market expansion, and partnership vitality, to continuously evaluate and steer the partnership activities. This integrated approach enables the team to navigate the dynamic AI landscape, fostering partnerships that drive innovation and growth.
 
-### Other considerations
+## Other considerations
 
 In addition to the core functions of a Partnerships and Business Development team, other considerations like the choice of systems, tools, methodologies, and governance play a crucial role in the gen AI industry. Effective systems and tools, such as CRM platforms and AI market analysis tools, are essential for managing partnerships, tracking progress, and analyzing market trends to inform strategic decisions. Establishing clear governance frameworks helps in maintaining transparency, managing risks, and aligning partnership objectives with the company’s ethical standards and regulatory requirements, ultimately sustaining long-term success and trust in the AI ecosystem.

@@ -5,7 +5,7 @@ pubDate: 2026-03-12
 tags: ["Edge AI", "Generative AI", "GTM Strategy", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/why-i-built-an-ai-lab-across-4-machines-edge-to-data-center-680c88196fa2"
 ---
-### Edge to Data Center: **Why I Built an AI Lab Across 4 Machines (Blog #0)**
+## Edge to Data Center: **Why I Built an AI Lab Across 4 Machines (Blog #0)**
 
 *(Disclaimer: The views in this article are my own and NOT generated or influenced by my current or past employers. Some of these have been evolving thoughts as industry matures while others are personal familiarity)*
 

@@ -9,7 +9,7 @@ The General AI domain is advancing at a remarkable pace. Recently, I participate
 
 As a Product Manager and Business Development Leader, I view these opportunities as pivotal moments to assess the direction in which the industry is heading and to develop nuanced insights of my own. Here are some emerging trends.
 
-### Reference Architecture
+## Reference Architecture
 
 Most discussions start off with a baseline understanding of the LLM or GenAI Architectures. This is a complex landscape where some newer frameworks/technologies are emerging on top of existing platforms like Public Clouds, GPUs, traditional AI/ML frameworks in the market. To help illustrate, in the image below, the categories identifies in green are relatively newer with emphasis on GenAI technology development.
 
@@ -19,7 +19,7 @@ The architecture combines Infrastructure Providers like Microsoft, Google Cloud 
 
 To discuss the emerging trends, I segregate them into three categories: Customer, Product, Partnership/Ecosystem.
 
-### Customer Insights
+## Customer Insights
 
 Despite the marketing buzz on genAI , the customer realities havent changed — outcome focus and business value driven. Since there is an industry-wide shortage of skilled professionals in genAI or LLM technology, customers are navigating this challenge like the Multi-cloud industry challenge before or CRM challenge before. Large customers are building up centers-of-excellence with investments, mid-market customers relying on partners to address this skill shortage while SMBs focused on point gen AI solutions. Some trends.
 
@@ -28,7 +28,7 @@ Despite the marketing buzz on genAI , the customer realities havent changed �
 -   **Low enterprise maturity, vendors as experts:** There are few people in the industry outside of the Google, Microsoft, AWS or gen AI companies like OpenAI, Cohere, Langchain etc., with the technical and architectural knowledge to deliver gen AI solutions. As a result enterprises view gen AI vendors as product as well gen AI solution experts. Enter the role of Solution Architects or Data Scientists working within the tech vendor organizations.
 -   **ROI Uncertainty:** Investment in AI often starts as a POC which may yield to a large scale deployment, however the ROI is unclear from the get go. Gen AI Sales motion is yet to catch up to the analytical rigor of Enterprise Software selling motion that includes vision setting, ROI/NPV analyses and measurable metrics. The architecture used at POC time will be different from the enterprise rollout version. While some POCs spend the time to architect solutions mimic enterprise rollout versions, more often these are an afterthought. Expect to see a lot more work in industry in setting up POCs for production level deployments.
 
-### Product Insights
+## Product Insights
 
 -   **Use Cases:** Most product managers design products that address 80% of the customer needs addressed (80/20 rule etc). However products need to manage a wide range of user inputs and scenarios, as customers often have expectations that may stretch the capabilities of the technology. Challenge is to not get bogged down by the 20% of use cases — the fringe cases.
 -   **Flexible Architectures:** A number of genAI technologies have an open source version and advanced monetized version (Freemium tiers). Customers that have higher level of maturity in gen AI tech or have skillset in open-source technologies prefer open source frameworks instead of monetized versions. Product managers are increasingly building flexibility and adaptability to meet varying customer needs E.g., a customer might prefer to use Weaviate or ChromaDB as a vectorDB and the products need to be flexible.
@@ -36,7 +36,7 @@ Despite the marketing buzz on genAI , the customer realities havent changed �
 -   **Enhancing User Experience:** Jupyter notebooks have a high degree of adoption in industry and most products support application development in the notebooks. However there is a shift towards providing optionality with more accessible intuitive user interfaces.
 -   **Prioritizing Reusability:** There is a strong focus on leveraging existing functionalities wherever possible, rather than developing new solutions from scratch, unless absolutely necessary. As I build the gen AI LLM applications, the sheer variety of reusable blocks and supported frameworks makes new custom development, almost unnecessary. E.g., a simple chatbot built on streamlit uses langchain, pypdf, python, streamlit, openai APIs, search engine interfaces, faiss, chromed, and various sources of information like search engines (duckduckgo etc.), wikipedia, arxiv and so on. A product managers role becomes creating a simplified interface and abstract away all these blocks.
 
-### Partnership & Ecosystem Insights
+## Partnership & Ecosystem Insights
 
 -   **Enhancing Reference Architectures:** Technology partnerships are crucial for filling out reference architectures with complementary technologies and capabilities. For e.g., a vector DB vendor can collaborate with embedding model vendor, foundational LLM vendor and design joint solutions and/or a joint GTM. From the customer standpoint managing fewer POCs and solutions can be easier than 3 different POCs. It also improves the cost-of-sale for all the vendors.
 -   **Product-centric Ecosystem Building:** Companies like LangChain are leading the charge in developing ecosystems that promote better connectivity and interoperability among various AI tools and platforms. One glance at Langchain documentation can show that langchain supports various language models (OpenA, Google, HuggingFace), Databased like SQL, NoSQL, etc., Search engines like duckduckgo, arXiv, knowledge bases and so on. While Llamaindex and other options continue to build out, the ecosystem will drive success for the end user.

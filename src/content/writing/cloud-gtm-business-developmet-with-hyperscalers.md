@@ -11,23 +11,23 @@ The public cloud industry is a critical part of the digital economy, delivering 
 
 For generative AI industry the existing public cloud ecosystem is a key part of the ecosystem, providing Compute, Storage, Networking, ISVs and a route to tap into the customer base that is committed to these ecosystems. Additionally these provide gen AI foundational models, AI/ML toolkits, environments all equipped to address enterprise customer needs.
 
-### Growth and Dynamics of the Multi-Cloud Industry
+## Growth and Dynamics of the Multi-Cloud Industry
 
 According to Gartner, the cloud computing industry, especially the multi-cloud sector, is expected to grow by 18% in 2025 alone, with the total market reaching approximately $600 billion. Companies have increasingly shifted from traditional IT solutions to public cloud platforms, attracted by the promise of increased efficiency, scalability, and reduced operational costs. A report from IDC highlights that by 2025, 51% of IT spending on data processing, software, servers, and storage will have shifted to the public cloud — a seismic shift from just 30% in 2021.
 
 Hyperscalers like AWS, Google, and Microsoft have been at the forefront of this wave, capturing substantial market share due to their robust infrastructure and wide range of services. McKinsey reports that these three companies combined hold over 60% of the market share in the public cloud sector. Meanwhile, Oracle, IBM, and Alibaba, while slightly behind the top three, are also strategically positioning themselves as platforms of choice for specific markets and industries, thereby enriching the ecosystem.
 
-### Strategic Dimensions of Multi-Cloud Adoption
+## Strategic Dimensions of Multi-Cloud Adoption
 
-#### Customer Perspective: The Value Proposition
+### Customer Perspective: The Value Proposition
 
 For businesses, the value proposition of adopting a multi-cloud approach is compelling. According to McKinsey, businesses that adopt a multi-cloud strategy achieve 25% higher profit margins than those that do not. This is due to enhanced resilience through geographical diversity, avoidance of vendor lock-in, and the ability to leverage best-of-breed services from multiple providers. For instance, a business might use AWS for its advanced AI and machine learning capabilities, while relying on Microsoft Azure for better integration with existing Windows and Office software, and Google Cloud for its analytics and data handling capabilities.
 
-#### Marketplaces and Co-Selling Opportunities
+### Marketplaces and Co-Selling Opportunities
 
 Cloud service providers have developed marketplaces that act as platforms where third-party developers can offer their applications directly to customers under the cloud provider’s umbrella. This setup benefits both the providers and the businesses, fostering an ecosystem where new solutions can be rapidly deployed and scaled. Furthermore, co-selling partnerships between cloud providers and enterprise customers have become a strategic tool, allowing for joint selling motions that align vendor and customer incentives and lead to deeper market penetration.
 
-#### Joint Go-To-Market (GTM) strategies
+### Joint Go-To-Market (GTM) strategies
 
 GTM encompass various levels of collaboration between companies and hyperscalers or public cloud providers, each offering unique benefits and opportunities for mutual growth and market penetration.
 
@@ -37,13 +37,13 @@ GTM encompass various levels of collaboration between companies and hyperscalers
 
 In summary, Joint Go-To-Market (GTM) strategies offer companies and hyperscalers or public cloud providers a spectrum of collaboration options to drive mutual success and deliver value to customers. From basic referrals to fully integrated business models, each level of collaboration presents opportunities for companies to leverage the strengths and resources of their partners, expand their market presence, and achieve sustainable growth in the dynamic cloud ecosystem.
 
-### Operational Considerations
+## Operational Considerations
 
 Salesforce Platform Alignment — Integrating the salesforce platform in a multi-cloud strategy is crucial for managing customer relationships across different cloud environments. This alignment ensures that sales teams can operate efficiently, have access to accurate data from various cloud services, and provide consistent customer experiences.
 
 Operating Model Adaptation — The operating model for multi-cloud environments needs to be adaptable and scalable. This involves rethinking traditional roles and processes to accommodate the dynamic nature of cloud services. For example, IT roles must evolve from managing on-premises infrastructure to overseeing cloud service governance, cost management, and vendor relationships.
 
-#### Looking Ahead at the Multi-Cloud Landscape
+### Looking Ahead at the Multi-Cloud Landscape
 
 As we look beyond 2025, the future of the multi-cloud industry appears not only promising but vital for the next wave of business innovations. Hyperscalers play a crucial role in the general AI industry, primarily due to their vast infrastructure capabilities and advanced technology platforms that are essential for developing, training, and deploying AI models at scale. Companies like Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP) provide the computational power and storage necessary to handle large datasets and complex algorithms, which are the backbone of AI development. Their cloud-based services offer accessibility and scalability to AI startups and established enterprises alike, enabling them to innovate and iterate on AI projects without the need for significant capital investment in physical hardware. Furthermore, hyperscalers contribute to the democratization of AI by offering pre-built machine learning models and tools that lower the barrier to entry for companies looking to integrate AI into their operations.
 

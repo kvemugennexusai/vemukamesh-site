@@ -71,7 +71,7 @@ const silicon = ['Broadcom', 'AMD', 'Silicon Graphics'];
       {highlights.map((h) => (
         <a class="card" href={h.href}>
           <span class="readout readout--accent">{h.metric}</span>
-          <h3>{h.title}</h3>
+          <p class="card-title">{h.title}</p>
           <p>{h.body}</p>
           <span class="card-go" aria-hidden="true">→</span>
         </a>
@@ -180,7 +180,7 @@ const silicon = ['Broadcom', 'AMD', 'Silicon Graphics'];
     transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
   }
   .card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--shadow-card); }
-  .card h3 { margin: 0.7rem 0 0.5rem; }
+  .card-title { font-family: var(--font-display); font-size: 1.32rem; line-height: 1.15; color: var(--ink); margin: 0.7rem 0 0.5rem; }
   .card p { color: var(--slate); font-size: 1rem; }
   .card-go { position: absolute; bottom: 1.2rem; left: 1.5rem; color: var(--accent); font-size: 1.1rem; }
 

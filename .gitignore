@@ -17,3 +17,10 @@ node_modules/
 
 # logs
 npm-debug.log*
+
+# dev/verification artifacts
+scripts/shots/
+scripts/*.log
+scripts/*.json
+scripts/.resume.html
+scripts/probe.html

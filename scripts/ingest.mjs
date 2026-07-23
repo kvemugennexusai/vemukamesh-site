@@ -156,6 +156,24 @@ for (const file of files) {
   // tidy: collapse >2 blank lines
   md = md.replace(/\n{3,}/g, '\n\n').trim() + '\n';
 
+  // Normalize heading order so there are no downward level skips (a11y
+  // heading-order). The article <h1> is the page title, so the first body
+  // heading is <h2> and no heading is ever more than one level deeper than
+  // the one before it. Relative structure (deeper / same / shallower) is kept.
+  let prevOrig = 1;
+  let prevOut = 1;
+  md = md.replace(/^(#{1,6}) /gm, (_, hashes) => {
+    const orig = hashes.length;
+    let out;
+    if (orig > prevOrig) out = prevOut + 1;
+    else if (orig === prevOrig) out = prevOut;
+    else out = prevOut - (prevOrig - orig);
+    out = Math.max(2, Math.min(out, prevOut + 1, 6));
+    prevOrig = orig;
+    prevOut = out;
+    return '#'.repeat(out) + ' ';
+  });
+
   const bodyText = body.textContent.replace(/\s+/g, ' ').trim();
   if (!subtitle) subtitle = bodyText.slice(0, 160).trim();
   const description = subtitle.length > 200 ? subtitle.slice(0, 197).trim() + '…' : subtitle;
