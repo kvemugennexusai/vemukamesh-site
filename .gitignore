@@ -24,3 +24,9 @@ scripts/*.log
 scripts/*.json
 scripts/.resume.html
 scripts/probe.html
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
