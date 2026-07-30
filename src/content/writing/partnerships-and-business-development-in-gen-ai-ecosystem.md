@@ -2,6 +2,7 @@
 title: "Partnerships and Business Development in gen AI Ecosystem"
 description: "(Disclaimer: The views in this article are my own and NOT generated or influenced by my current or past employers. Thanks to various team…"
 pubDate: 2024-04-12
+category: "ecosystem-strategy"
 tags: ["Cloud GTM", "Partnerships", "Value & Pricing", "Generative AI"]
 mediumUrl: "https://medium.com/@vemukamesh/partnerships-and-business-development-in-gen-ai-ecosystem-336f50413412"
 ---

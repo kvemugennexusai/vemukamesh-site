@@ -2,6 +2,7 @@
 title: "Value Selling — Demystified"
 description: "As we welcome the 4th industrial revolution, enterprise software industry has seen explosive growth. Enterprises both big and small are…"
 pubDate: 2020-07-19
+category: "customer-success"
 tags: ["Partnerships", "Customer Success", "Value & Pricing", "Generative AI"]
 mediumUrl: "https://medium.com/@vemukamesh/value-selling-demystified-ec30554d9d04"
 ---

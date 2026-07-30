@@ -2,6 +2,8 @@
 title: "Edge to Data Center: RaspberryPi The $100 AI Computer(Blog #1)"
 description: "What a Raspberry Pi 5 Actually Delivers on PostgreSQL and Vector Search"
 pubDate: 2026-03-22
+category: "builder-series"
+seriesOrder: 3
 tags: ["Edge AI", "Generative AI", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-raspberrypi-the-100-ai-computer-blog-1-74233ebc66c9"
 ---

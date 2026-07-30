@@ -2,6 +2,7 @@
 title: "Customer Success Use Case Libraries: Standard Value Realization Paths"
 description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
 pubDate: 2023-11-20
+category: "customer-success"
 tags: ["Edge AI", "Partnerships", "Customer Success", "Value & Pricing"]
 mediumUrl: "https://medium.com/@vemukamesh/customer-success-use-case-libraries-standard-value-realization-paths-1c00135ee821"
 ---

@@ -2,6 +2,8 @@
 title: "Monetized Customer Success: Part D — Operationalizing at Scale"
 description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
 pubDate: 2023-11-14
+category: "customer-success"
+seriesOrder: 4
 tags: ["Partnerships", "Customer Success", "Value & Pricing", "GTM Strategy"]
 mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-part-d-operationalizing-at-scale-63ed75d6ab46"
 ---

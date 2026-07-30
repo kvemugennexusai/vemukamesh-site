@@ -2,6 +2,8 @@
 title: "Edge to Data Center: Paged Attention on Nvidia DGX(Blog #4B)"
 description: "PagedAttention and vLLMs on the DGX Spark GB10"
 pubDate: 2026-03-17
+category: "builder-series"
+seriesOrder: 8
 tags: ["Edge AI", "Partnerships", "Generative AI", "GTM Strategy"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-paged-attention-on-nvidia-dgx-blog-4b-9996f5e44292"
 ---

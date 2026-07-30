@@ -2,6 +2,8 @@
 title: "Monetized Customer Success : Part 1: Motivation, Challenges and Strategies"
 description: "Customer Success in B2B SaaS industry continues to be a rapid evolution. If you are in B2B enterprise SaaS Industry, you have heard about…"
 pubDate: 2023-11-03
+category: "customer-success"
+seriesOrder: 1
 tags: ["Partnerships", "Customer Success", "Value & Pricing", "Generative AI"]
 mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-part-1-motivation-challenges-and-strategies-a83b330f965"
 ---

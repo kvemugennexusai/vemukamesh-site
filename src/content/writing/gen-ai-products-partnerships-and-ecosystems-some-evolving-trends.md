@@ -2,6 +2,7 @@
 title: "Gen AI Products, Partnerships and Ecosystems —Some evolving trends"
 description: "The General AI domain is advancing at a remarkable pace. Recently, I participated in a week-long intensive learning session focusing on LLM…"
 pubDate: 2024-05-07
+category: "ecosystem-strategy"
 tags: ["Edge AI", "Cloud GTM", "Partnerships", "Value & Pricing"]
 mediumUrl: "https://medium.com/@vemukamesh/gen-ai-products-partnerships-and-ecosystems-some-evolving-trends-a7f553d86077"
 ---

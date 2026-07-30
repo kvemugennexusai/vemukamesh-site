@@ -2,6 +2,8 @@
 title: "Edge to Data Center: Cross Platform Comparison (Blog #5)"
 description: "What Four AI Platforms Taught Me About Enterprise Infrastructure Strategy"
 pubDate: 2026-03-22
+category: "builder-series"
+seriesOrder: 9
 tags: ["Edge AI", "Cloud GTM", "Partnerships", "Generative AI"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-cross-platform-comparison-blog-5-650ec729f009"
 ---

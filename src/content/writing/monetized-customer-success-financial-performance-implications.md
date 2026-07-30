@@ -2,6 +2,8 @@
 title: "Monetized Customer Success: Financial Performance Implications"
 description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
 pubDate: 2023-12-20
+category: "customer-success"
+seriesOrder: 5
 tags: ["Edge AI", "Customer Success", "Value & Pricing", "GTM Strategy"]
 mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-financial-performance-analysis-388eb26f55df"
 ---

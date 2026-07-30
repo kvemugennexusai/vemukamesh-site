@@ -2,6 +2,8 @@
 title: "Edge AI is ready, Ecosystem not yet: A practitioner perspective"
 description: "I spent a weekend building a Private AI stack on a $250 edge device. Here’s what every enterprise AI leader needs to know."
 pubDate: 2026-03-02
+category: "builder-series"
+seriesOrder: 1
 tags: ["Edge AI", "Partnerships", "Generative AI", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-ai-is-ready-ecosystem-not-yet-a-practitioner-perspective-3e4c80e5e250"
 ---

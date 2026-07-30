@@ -2,6 +2,8 @@
 title: "Edge to Data Center: Paged Attention on Mac Studio(Blog #3B)"
 description: "The Mac Studio LLM Serving Showdown: Ollama vs llama.cpp vs MLX — and why vLLM"
 pubDate: 2026-03-16
+category: "builder-series"
+seriesOrder: 7
 tags: ["Edge AI", "Generative AI", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-developer-desktop-an-ai-powerhouse-blog-3b-03cafad7135d"
 ---

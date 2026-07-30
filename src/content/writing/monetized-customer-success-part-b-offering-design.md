@@ -2,6 +2,8 @@
 title: "Monetized Customer Success: Part B. Offering Design"
 description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
 pubDate: 2023-11-09
+category: "customer-success"
+seriesOrder: 2
 tags: ["Partnerships", "Customer Success", "Value & Pricing", "GTM Strategy"]
 mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-part-2-offering-design-5587e1a853ea"
 ---

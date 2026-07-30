@@ -2,6 +2,7 @@
 title: "Google’s TurboQuant : Implications for Enterprise AI GTM"
 description: "A product strategist’s case for understanding AI infrastructure"
 pubDate: 2026-04-12
+category: "ecosystem-strategy"
 tags: ["Edge AI", "Value & Pricing", "Generative AI", "GTM Strategy"]
 mediumUrl: "https://medium.com/@vemukamesh/googles-turboquant-validation-some-insights-97e8771daca7"
 ---

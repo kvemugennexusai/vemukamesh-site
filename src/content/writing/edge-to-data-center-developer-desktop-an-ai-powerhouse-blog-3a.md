@@ -2,6 +2,8 @@
 title: "Edge to Data Center: Developer Desktop an AI Powerhouse (Blog #3A)"
 description: "When Your Developer Laptop Becomes an AI Powerhouse: Mac Studio M4 Max Benchmarks"
 pubDate: 2026-03-16
+category: "builder-series"
+seriesOrder: 6
 tags: ["Edge AI", "Generative AI", "GTM Strategy", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-developer-desktop-an-ai-powerhouse-blog-3-6e42e2ec3f60"
 ---

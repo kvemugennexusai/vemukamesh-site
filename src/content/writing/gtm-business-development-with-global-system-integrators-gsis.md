@@ -2,6 +2,7 @@
 title: "GTM Business Development with Global System Integrators (GSIs)"
 description: "In enterprise B2B SaaS world, System Integrators have incredible scale, with a footprint across hundreds of accounts often the largest…"
 pubDate: 2024-01-25
+category: "ecosystem-strategy"
 tags: ["Edge AI", "Cloud GTM", "Partnerships", "Customer Success"]
 mediumUrl: "https://medium.com/@vemukamesh/gtm-business-development-with-global-system-integrators-gsis-dbd0ab0aa478"
 ---

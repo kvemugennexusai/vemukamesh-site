@@ -2,6 +2,8 @@
 title: "Monetized Customer Success: Part C. GTM Design, Pricing and Launch"
 description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
 pubDate: 2023-11-10
+category: "customer-success"
+seriesOrder: 3
 tags: ["Edge AI", "Partnerships", "Customer Success", "Value & Pricing"]
 mediumUrl: "https://medium.com/@vemukamesh/monetized-customer-success-part-c-gtm-design-pricing-and-launch-2170e9eeac0f"
 ---

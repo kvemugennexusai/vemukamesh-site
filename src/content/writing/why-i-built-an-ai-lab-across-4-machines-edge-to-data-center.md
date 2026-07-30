@@ -2,6 +2,8 @@
 title: "Why I Built an AI Lab Across 4 Machines — Edge to Data Center"
 description: "A product strategist’s case for understanding AI infrastructure"
 pubDate: 2026-03-12
+category: "builder-series"
+seriesOrder: 2
 tags: ["Edge AI", "Generative AI", "GTM Strategy", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/why-i-built-an-ai-lab-across-4-machines-edge-to-data-center-680c88196fa2"
 ---

@@ -1,25 +1,33 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { SITE } from '../../consts';
-import { sortByDate, formatDate, readMinutes } from '../../utils';
+import { SITE, WRITING_CATEGORIES } from '../../consts';
+import { sortWithinCategory, formatDate, readMinutes } from '../../utils';
 
 export async function getStaticPaths() {
-  const posts = (await getCollection('writing')).sort(sortByDate);
-  return posts.map((post, i) => ({
-    params: { slug: post.id },
-    props: {
-      post,
-      newer: posts[i - 1] ?? null, // more recent
-      older: posts[i + 1] ?? null, // less recent
-    },
-  }));
+  const posts = await getCollection('writing');
+  // Neighbours stay inside a section, so multi-part series read straight through.
+  return posts.map((post) => {
+    const siblings = posts
+      .filter((p) => p.data.category === post.data.category)
+      .sort(sortWithinCategory);
+    const i = siblings.findIndex((p) => p.id === post.id);
+    return {
+      params: { slug: post.id },
+      props: {
+        post,
+        prev: siblings[i - 1] ?? null, // earlier in the section
+        next: siblings[i + 1] ?? null, // later in the section
+      },
+    };
+  });
 }
 
-const { post, newer, older } = Astro.props;
+const { post, prev, next } = Astro.props;
 const { Content } = await render(post);
 const mins = readMinutes(post.body);
 const canonical = `/writing/${post.id}/`;
+const category = WRITING_CATEGORIES.find((c) => c.slug === post.data.category)!;
 ---
 
 <Base
@@ -32,6 +40,15 @@ const canonical = `/writing/${post.id}/`;
 >
   <article class="wrap article">
     <header class="art-head">
+      <div class="meta readout">
+        <a class="cat" href={`/writing#${category.slug}`}>{category.label}</a>
+        {post.data.seriesOrder && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span class="seq">Part {post.data.seriesOrder}</span>
+          </>
+        )}
+      </div>
       <div class="meta readout">
         <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
         <span aria-hidden="true">·</span>
@@ -57,21 +74,23 @@ const canonical = `/writing/${post.id}/`;
           <a href={post.data.mediumUrl} rel="noopener" target="_blank">Medium</a>
         </p>
       )}
-      <nav class="prevnext" aria-label="More essays">
-        {older ? (
-          <a class="pn pn--prev" href={`/writing/${older.id}/`}>
-            <span class="readout">← Older</span>
-            <span class="pn-title">{older.data.title}</span>
+      <nav class="prevnext" aria-label={`More in ${category.label}`}>
+        {prev ? (
+          <a class="pn pn--prev" href={`/writing/${prev.id}/`}>
+            <span class="readout">← Previous</span>
+            <span class="pn-title">{prev.data.title}</span>
           </a>
         ) : <span />}
-        {newer ? (
-          <a class="pn pn--next" href={`/writing/${newer.id}/`}>
-            <span class="readout">Newer →</span>
-            <span class="pn-title">{newer.data.title}</span>
+        {next ? (
+          <a class="pn pn--next" href={`/writing/${next.id}/`}>
+            <span class="readout">Next →</span>
+            <span class="pn-title">{next.data.title}</span>
           </a>
         ) : <span />}
       </nav>
-      <p class="backlink"><a href="/writing" class="readout">↩ All writing</a></p>
+      <p class="backlink">
+        <a href={`/writing#${category.slug}`} class="readout">↩ All {category.label}</a>
+      </p>
     </footer>
   </article>
 </Base>
@@ -79,7 +98,11 @@ const canonical = `/writing/${post.id}/`;
 <style>
   .article { padding-top: clamp(2rem, 5vw, 3.5rem); max-width: 760px; }
   .art-head { margin-bottom: 2.4rem; }
-  .meta { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.1rem; }
+  .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 0.5rem; }
+  .meta + .meta { margin-bottom: 1.1rem; }
+  .cat { color: var(--accent); text-decoration: none; }
+  .cat:hover { text-decoration: underline; }
+  .seq { color: var(--slate); }
   .art-head h1 { font-size: clamp(2rem, 5.2vw, 3.1rem); margin-bottom: 0.8rem; }
   .standfirst {
     font-family: var(--font-display);
