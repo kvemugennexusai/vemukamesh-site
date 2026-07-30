@@ -1,5 +1,5 @@
 ---
-title: "Cloud GTM: Business Developmet with Hyperscalers"
+title: "Cloud GTM: Business Development with Hyperscalers"
 description: "(Disclaimer: The views in this article are my own and NOT generated or influenced by my current or past employers. I had originally started…"
 pubDate: 2024-05-10
 category: "ecosystem-strategy"
