@@ -5,13 +5,23 @@ const projects = [
   {
     name: 'Multi-Party AI Alliances',
     org: 'EDB',
+    track: 'Partnerships',
     period: '2025 to Present',
     metrics: ['NVIDIA, IBM, Supermicro', '$50M+ partner-influenced pipeline'],
     body: `Scaling EDB's AI platform through ISV, GSI, and OEM collaboration, co-engineering validated AI stacks for financial services accounts, and packaging capability into repeatable co-sell offers with GSIs and regional SIs.`,
   },
   {
+    name: 'Rai, Agentic AI Support Product',
+    org: 'EDB',
+    track: 'Customer experience',
+    period: '2024 to 2025',
+    metrics: ['30% deflection', '25% faster resolution', '6 months'],
+    body: `Owned the full offer lifecycle from concept to enterprise-wide deployment, delivered through a team of 14. Set the pricing, offer tiers, and consumption frameworks for the AI services portfolio around them.`,
+  },
+  {
     name: 'Enterprise GenAI Ecosystem',
     org: 'VMware',
+    track: 'Ecosystem strategy',
     period: '2022 to 2024',
     metrics: ['NVIDIA, Hugging Face, Run:ai', '$500M+ pipeline'],
     body: `Joint GTM programs, alliance strategy, and co-sell execution that established VMware as an enterprise GenAI platform, with vertical motions across financial services, healthcare, retail, and public sector.`,
@@ -19,30 +29,26 @@ const projects = [
   {
     name: '$300M ARR Portfolio P&L',
     org: 'VMware',
+    track: 'Customer experience',
     period: '2020 to 2022',
     metrics: ['$300M ARR', '25% CAGR', '3 verticals'],
     body: `Global CX and cloud services portfolio across all VMware franchises, with a partner-led delivery framework that scaled reach without proportional headcount, and expansion into Telco, CSP, and SLED.`,
   },
   {
-    name: 'Industrial IoT Partnerships',
-    org: 'Cummins',
-    period: '2013 to 2017',
-    metrics: ['$50M+ closed', 'BCG Digital Ventures'],
-    body: `Originated, structured, and closed two strategic technology partnerships in emerging digital services markets; built the monetization model for the IoT and telematics platform.`,
-  },
-  {
-    name: 'Rai, Agentic AI Support Product',
-    org: 'EDB',
-    period: '2024 to 2025',
-    metrics: ['30% deflection', '25% faster resolution', '6 months'],
-    body: `Owned the full offer lifecycle from concept to enterprise-wide deployment, delivered through a team of 14.`,
-  },
-  {
     name: 'Business Value Platform',
     org: 'Salesforce',
+    track: 'Customer experience',
     period: '2017 to 2019',
     metrics: ['ROI frameworks', 'Win-rate improvement'],
     body: `Built the ROI frameworks, Business Capability Value Maps, and commercial narrative tools supporting enterprise sales cycles for the Customer Success organization, improving win rates on platform deals across Sales, Service, and Marketing Cloud accounts.`,
+  },
+  {
+    name: 'Industrial IoT Partnerships',
+    org: 'Cummins',
+    track: 'Partnerships',
+    period: '2013 to 2017',
+    metrics: ['$50M+ closed', 'BCG Digital Ventures'],
+    body: `Originated, structured, and closed two strategic technology partnerships in emerging digital services markets; built the monetization model for the IoT and telematics platform.`,
   },
 ];
 
@@ -51,14 +57,14 @@ const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Grap
 
 <Base
   title="Projects"
-  description="Selected work from Kamesh Vemu: multi-party AI alliances, enterprise GenAI co-sell, portfolio P&L, and closed technology partnerships."
+  description="Selected work from Kamesh Vemu across customer experience portfolios, strategic partnerships, and ecosystem strategy for enterprise AI and cloud platforms."
 >
   <section class="wrap head">
     <p class="readout readout--accent">Selected work</p>
     <h1>Projects</h1>
     <p class="lede">
-      Alliances, co-sell motions, and portfolio ownership, measured in partner-sourced pipeline and
-      revenue.
+      CX portfolios, partnerships, and ecosystem strategy, measured in revenue, adoption, and
+      partner-sourced pipeline.
     </p>
   </section>
 
@@ -70,6 +76,7 @@ const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Grap
           <div class="proj-side">
             <span class="readout readout--accent">{p.org}</span>
             <span class="readout period">{p.period}</span>
+            <span class="readout track">{p.track}</span>
           </div>
           <div class="proj-main">
             <h2>{p.name}</h2>
@@ -100,6 +107,7 @@ const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Grap
   .proj + .proj { border-top: 1px solid var(--line); }
   .proj-side { display: flex; flex-direction: column; gap: 0.5rem; }
   .period { color: var(--slate); }
+  .track { color: var(--slate); text-transform: none; letter-spacing: 0.04em; }
   .proj-main h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); margin-bottom: 1rem; }
   .metrics {
     list-style: none;
