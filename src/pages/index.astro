@@ -4,22 +4,22 @@ import { SITE } from '../consts';
 
 const highlights = [
   {
-    metric: 'Alliances at scale',
+    metric: 'Customer experience',
+    title: '$300M ARR portfolio at 25% CAGR',
+    body: 'Global CX, customer success, and services portfolios with P&L ownership, from offer strategy and pricing through value realization.',
+    href: '/projects',
+  },
+  {
+    metric: 'Partnerships',
     title: 'NVIDIA, IBM, Supermicro, Hugging Face, Run:ai',
-    body: 'Multi-party ISV, GSI, and OEM programs that convert partner capability into enterprise revenue.',
+    body: 'Multi-party ISV, OEM, and GSI alliances, co-engineered solution stacks, and repeatable co-sell offers.',
     href: '/projects',
   },
   {
-    metric: 'Portfolio P&L',
-    title: '$300M ARR at 25% CAGR',
-    body: 'Global CX and cloud services portfolio across all VMware franchises.',
+    metric: 'Ecosystem strategy',
+    title: 'Partner-led GTM at platform scale',
+    body: 'Alliance sequencing, partner-led delivery frameworks, and vertical motions across financial services, telco, healthcare, and public sector.',
     href: '/projects',
-  },
-  {
-    metric: 'Writing',
-    title: 'Enterprise GTM and AI ecosystems',
-    body: 'Essays on alliances, partner-led growth, and where enterprise AI value accrues.',
-    href: '/writing',
   },
 ];
 
@@ -29,14 +29,14 @@ const credentials = ['VMware', 'EDB', 'Salesforce', 'Cummins', 'McKinsey'];
 <Base title={SITE.title} description={SITE.description}>
   <!-- HERO -->
   <section class="hero wrap">
-    <p class="readout readout--accent eyebrow">Ecosystem Strategy · Alliances · Enterprise AI</p>
+    <p class="readout readout--accent eyebrow">Customer Experience · Partnerships · Ecosystem Strategy</p>
     <h1>Kamesh Vemu</h1>
-    <p class="subhead">I turn partner capability into enterprise revenue.</p>
+    <p class="subhead">CX, partnerships, and ecosystem strategy for enterprise AI and cloud platforms.</p>
     <p class="intro">
-      Fifteen years building alliance strategy, co-sell motions, and partner-led go-to-market for
-      cloud and AI platforms at VMware, EDB, Salesforce, Cummins, and McKinsey. I work where
-      ecosystem strategy meets enterprise revenue: multi-party alliances with NVIDIA, IBM, and
-      Supermicro, GSI and hyperscaler co-sell, and portfolio P&amp;L ownership at scale.
+      Fifteen years across VMware, EDB, Salesforce, Cummins, and McKinsey, working three threads that
+      reinforce each other: CX and customer success portfolios with P&amp;L ownership, partnerships
+      and alliances with ISVs, OEMs, and GSIs, and the ecosystem strategy that turns both into
+      enterprise revenue.
     </p>
 
     <div class="cta">
@@ -46,7 +46,7 @@ const credentials = ['VMware', 'EDB', 'Salesforce', 'Cummins', 'McKinsey'];
 
     <div class="credrail" aria-label="Career track record">
       <div class="cred">
-        <span class="readout">Strategy &amp; GTM</span>
+        <span class="readout">Track record</span>
         <ul>{credentials.map((c) => <li>{c}</li>)}</ul>
       </div>
     </div>
