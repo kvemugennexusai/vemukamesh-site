@@ -1,9 +1,9 @@
 ---
 title: "Edge to Data Center: GPU-Accelerated Vector Search on a Jetson Orin Nano (Blog #2A)"
-description: "A product strategist’s case for understanding AI infrastructure"
+description: "How far vector search and local inference push on a $250 Jetson Orin Nano, with real benchmarks and honest failure modes."
 pubDate: 2026-03-15
 category: "builder-series"
-seriesOrder: 4
+seriesOrder: 3
 tags: ["Edge AI", "Generative AI", "GTM Strategy", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-gpu-accelerated-vector-search-on-a-jetson-orin-nano-blog-2-8474a1df40a0"
 ---

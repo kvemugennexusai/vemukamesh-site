@@ -1,6 +1,6 @@
 ---
 title: "Monetized Customer Success: Part B. Offering Design"
-description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
+description: "Designing a monetized success offering from first principles: the guideposts, the white space within services, and the criteria the offering has to meet."
 pubDate: 2023-11-09
 category: "customer-success"
 seriesOrder: 2

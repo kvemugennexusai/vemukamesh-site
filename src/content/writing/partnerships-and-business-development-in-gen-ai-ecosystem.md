@@ -1,6 +1,6 @@
 ---
 title: "Partnerships and Business Development in gen AI Ecosystem"
-description: "(Disclaimer: The views in this article are my own and NOT generated or influenced by my current or past employers. Thanks to various team…"
+description: "What partnership teams are actually for in gen AI. Partner types, differing motivations, and the roles Product, GTM, Sales, and Marketing play in delivering a partnership."
 pubDate: 2024-04-12
 category: "ecosystem-strategy"
 tags: ["Cloud GTM", "Partnerships", "Value & Pricing", "Generative AI"]

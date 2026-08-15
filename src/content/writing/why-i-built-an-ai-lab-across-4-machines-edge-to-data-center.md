@@ -1,9 +1,9 @@
 ---
 title: "Why I Built an AI Lab Across 4 Machines — Edge to Data Center"
-description: "A product strategist’s case for understanding AI infrastructure"
+description: "Four platforms, one Postgres stack, and why validated commodity hardware beats purpose-built AI appliances in the enterprise."
 pubDate: 2026-03-12
 category: "builder-series"
-seriesOrder: 2
+seriesOrder: 1
 tags: ["Edge AI", "Generative AI", "GTM Strategy", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/why-i-built-an-ai-lab-across-4-machines-edge-to-data-center-680c88196fa2"
 ---

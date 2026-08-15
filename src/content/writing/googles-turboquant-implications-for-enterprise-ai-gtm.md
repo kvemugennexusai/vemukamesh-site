@@ -1,6 +1,6 @@
 ---
 title: "Google’s TurboQuant : Implications for Enterprise AI GTM"
-description: "A product strategist’s case for understanding AI infrastructure"
+description: "Google's KV cache compression tested on a DGX Spark and a Mac Studio: 5.33x compression, and what it means for concurrency."
 pubDate: 2026-04-12
 category: "ecosystem-strategy"
 tags: ["Edge AI", "Value & Pricing", "Generative AI", "GTM Strategy"]

@@ -1,6 +1,6 @@
 ---
 title: "Monetized Customer Success: Financial Performance Implications"
-description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
+description: "Success offers are products and carry the same financial questions. Revenue potential, attach rate, and price as a percentage of average deal size."
 pubDate: 2023-12-20
 category: "customer-success"
 seriesOrder: 5

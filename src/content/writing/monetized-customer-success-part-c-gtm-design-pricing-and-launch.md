@@ -1,6 +1,6 @@
 ---
 title: "Monetized Customer Success: Part C. GTM Design, Pricing and Launch"
-description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
+description: "From cost of service delivery to pricing floor to launch. Building the delivery model, the demand and capacity model, and deciding how much to show the customer."
 pubDate: 2023-11-10
 category: "customer-success"
 seriesOrder: 3

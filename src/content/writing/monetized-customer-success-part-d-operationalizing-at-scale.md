@@ -1,6 +1,6 @@
 ---
 title: "Monetized Customer Success: Part D — Operationalizing at Scale"
-description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
+description: "Governance forums, sales review cadence, and product feedback loops: the operational scaffolding a monetized success offering needs as it scales."
 pubDate: 2023-11-14
 category: "customer-success"
 seriesOrder: 4

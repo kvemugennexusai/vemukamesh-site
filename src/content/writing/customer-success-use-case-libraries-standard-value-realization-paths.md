@@ -1,6 +1,6 @@
 ---
 title: "Customer Success Use Case Libraries: Standard Value Realization Paths"
-description: "(Disclaimer: The views in this article are my own and NOT representative of my current or past employers)"
+description: "Codifying expert knowledge into structured value realization paths: why a centralized use case library beats bespoke customer engagements, and how to build one."
 pubDate: 2023-11-20
 category: "customer-success"
 tags: ["Edge AI", "Partnerships", "Customer Success", "Value & Pricing"]

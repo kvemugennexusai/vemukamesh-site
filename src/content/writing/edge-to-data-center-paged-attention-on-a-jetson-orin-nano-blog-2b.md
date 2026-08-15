@@ -1,9 +1,9 @@
 ---
 title: "Edge to Data Center: Paged Attention on a Jetson Orin Nano (Blog #2B)"
-description: "A product strategist’s case for understanding AI infrastructure"
+description: "Can vLLM and PagedAttention run on 8GB of ARM64 unified memory? Testing the throughput engine at the edge."
 pubDate: 2026-03-15
 category: "builder-series"
-seriesOrder: 5
+seriesOrder: 4
 tags: ["Edge AI", "Partnerships", "Generative AI", "Enterprise Tech"]
 mediumUrl: "https://medium.com/@vemukamesh/edge-to-data-center-paged-attention-on-a-jetson-orin-nano-blog-3-b32bc473964d"
 ---
