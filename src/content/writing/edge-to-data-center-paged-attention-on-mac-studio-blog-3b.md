@@ -1,6 +1,6 @@
 ---
 title: "Edge to Data Center: Paged Attention on Mac Studio (Blog #3B)"
-description: "The Mac Studio LLM Serving Showdown: Ollama vs llama.cpp vs MLX — and why vLLM"
+description: "The Mac Studio LLM Serving Showdown: Ollama vs llama.cpp vs MLX, and why vLLM"
 pubDate: 2026-03-16
 category: "builder-series"
 seriesOrder: 6
