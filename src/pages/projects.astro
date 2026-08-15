@@ -3,53 +3,62 @@ import Base from '../layouts/Base.astro';
 
 const projects = [
   {
-    name: 'EDB Envoy — Agentic RAG in Production',
+    name: 'Multi-Party AI Alliances',
     org: 'EDB',
-    period: '2024–2025',
-    metrics: ['30% deflection ↑', '25% faster resolution', '6 months'],
-    body: `Led EDB's most consequential strategic program: a production agentic RAG system taken from concept to enterprise-wide deployment. Owned GTM strategy, field enablement, partner integration, and outcome accountability. Delivered a 30% deflection improvement and 25% reduction in time-to-resolution within six months.`,
+    period: '2025 to Present',
+    metrics: ['NVIDIA, IBM, Supermicro', '$50M+ partner-influenced pipeline'],
+    body: `Scaling EDB's AI platform through ISV, GSI, and OEM collaboration, co-engineering validated AI stacks for financial services accounts, and packaging capability into repeatable co-sell offers with GSIs and regional SIs.`,
   },
   {
-    name: 'VMware Cross-Cloud — $500M+ ARR Platform GTM',
+    name: 'Enterprise GenAI Ecosystem',
     org: 'VMware',
-    period: '2020–2024',
-    metrics: ['$500M+ ARR', '$250M in 8 months', '25% CAGR', '500+ accounts'],
-    body: `Led GTM strategy for VMware's Cross-Cloud cloud and AI platform initiative across field sales, indirect, GSI, and hyperscaler co-sell channels. Architected the GTM blueprint — programs, sequencing, financial rationale — and drove the business to $250M ARR in 8 months at 25% CAGR across 500+ strategic accounts, through the SaaS transformation and the Broadcom acquisition. Four "At Our Best" leadership awards.`,
+    period: '2022 to 2024',
+    metrics: ['NVIDIA, Hugging Face, Run:ai', '$500M+ partner-sourced pipeline'],
+    body: `Joint GTM programs, alliance strategy, and co-sell execution that established VMware as an enterprise GenAI platform, with vertical motions across financial services, healthcare, retail, and public sector.`,
   },
   {
-    name: 'Salesforce Business Value Platform',
-    org: 'Salesforce',
-    period: '2017–2019',
-    metrics: ['ROI frameworks', 'Win-rate ↑'],
-    body: `Built the ROI frameworks, Business Capability Value Maps, and commercial narrative tools supporting enterprise sales cycles for the Chief Customer Officer organization — improving win rates on platform deals across Sales, Service, and Marketing Cloud accounts.`,
+    name: '$300M ARR Portfolio P&L',
+    org: 'VMware',
+    period: '2020 to 2022',
+    metrics: ['$300M ARR', '25% CAGR', '3 verticals'],
+    body: `Global CX and cloud services portfolio across all VMware franchises, with a partner-led delivery framework that scaled reach without proportional headcount, and expansion into Telco, CSP, and SLED.`,
   },
   {
-    name: 'Industrial IoT & AI Platform — $0.5B Growth Initiative',
+    name: 'Industrial IoT Partnerships',
     org: 'Cummins',
-    period: '2013–2017',
-    metrics: ['$0.5B initiative', '$50M+ partnerships'],
-    body: `Led GTM strategy and commercial model design for Cummins' Industrial IoT and AI platform business — a net-new recurring-revenue initiative. Led the BCG Digital Ventures engagement and originated and closed two strategic technology partnerships totaling $50M+.`,
+    period: '2013 to 2017',
+    metrics: ['$50M+ closed', 'BCG Digital Ventures'],
+    body: `Originated, structured, and closed two strategic technology partnerships in emerging digital services markets; built the monetization model for the IoT and telematics platform.`,
   },
   {
-    name: 'First 10G Ethernet Switch',
-    org: 'Broadcom/NetLogic',
-    period: '2000s',
-    metrics: ['Industry first', 'x86 @ AMD'],
-    body: `Senior design engineer on the industry's first 10G Ethernet switch; earlier, high-performance x86 microprocessor design at AMD. The technical foundation behind everything above.`,
+    name: 'Rai, Agentic AI Support Product',
+    org: 'EDB',
+    period: '2024 to 2025',
+    metrics: ['30% deflection', '25% faster resolution', '6 months'],
+    body: `Owned the full offer lifecycle from concept to [DEPLOYMENT SCOPE], delivered through a team of 14.`,
+  },
+  {
+    name: 'Business Value Platform',
+    org: 'Salesforce',
+    period: '2017 to 2019',
+    metrics: ['ROI frameworks', 'Win-rate improvement'],
+    body: `Built the ROI frameworks, Business Capability Value Maps, and commercial narrative tools supporting enterprise sales cycles for the Customer Success organization, improving win rates on platform deals across Sales, Service, and Marketing Cloud accounts.`,
   },
 ];
+
+const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Graphics, working on x86 microprocessors and 10G Ethernet silicon.`;
 ---
 
 <Base
   title="Projects"
-  description="Selected case studies from Kamesh Vemu's career in enterprise GTM strategy — from $500M+ ARR platform GTM to the industry's first 10G Ethernet switch."
+  description="Selected work from Kamesh Vemu: multi-party AI alliances, enterprise GenAI co-sell, portfolio P&L, and closed technology partnerships."
 >
   <section class="wrap head">
     <p class="readout readout--accent">Selected work</p>
     <h1>Projects</h1>
     <p class="lede">
-      A career measured in commercial outcomes — from platform GTM at scale to production AI, back
-      to the silicon foundation underneath it all.
+      Alliances, co-sell motions, and portfolio ownership, measured in partner-sourced pipeline and
+      revenue.
     </p>
   </section>
 
@@ -72,6 +81,7 @@ const projects = [
         </article>
       ))}
     </div>
+    <p class="engineering">{engineering}</p>
   </section>
 </Base>
 
@@ -109,6 +119,14 @@ const projects = [
     letter-spacing: 0.05em;
   }
   .proj-main p { color: var(--ink-soft); max-width: 66ch; font-size: 1.08rem; }
+
+  .engineering {
+    border-top: 1px solid var(--line);
+    padding-top: 1.6rem;
+    color: var(--slate);
+    font-size: 0.98rem;
+    max-width: 66ch;
+  }
 
   @media (max-width: 680px) {
     .proj { grid-template-columns: 1fr; gap: 0.9rem; }
