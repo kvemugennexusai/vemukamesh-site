@@ -11,42 +11,39 @@ const catLabel = (slug: string) =>
 
 const highlights = [
   {
-    metric: '$500M+ ARR',
-    title: 'Platform GTM at scale',
-    body: 'Led GTM strategy for VMware Cross-Cloud; drove $250M ARR in 8 months at 25% CAGR.',
+    metric: 'Alliances at scale',
+    title: 'NVIDIA, IBM, Supermicro, Hugging Face, Run:ai',
+    body: 'Multi-party ISV, GSI, and OEM programs that convert partner capability into enterprise revenue.',
     href: '/projects',
   },
   {
-    metric: 'AI in production',
-    title: 'EDB Envoy — agentic RAG',
-    body: 'Built and shipped enterprise-wide: 30% deflection improvement in six months.',
+    metric: 'Portfolio P&L',
+    title: '$300M ARR at 25% CAGR',
+    body: 'Global CX and cloud services portfolio across all VMware franchises.',
     href: '/projects',
   },
   {
     metric: 'Writing',
-    title: 'The strategy–engineering interface',
-    body: 'Essays on AI platforms, enterprise GTM, and edge-to-data-center systems.',
+    title: 'Enterprise GTM and AI ecosystems',
+    body: 'Essays on alliances, partner-led growth, and where enterprise AI value accrues.',
     href: '/writing',
   },
 ];
 
-const credentials = ['VMware', 'EDB', 'Salesforce', 'DataRobot', 'McKinsey'];
-const silicon = ['Broadcom', 'AMD', 'Silicon Graphics'];
+const credentials = ['VMware', 'EDB', 'Salesforce', 'Cummins', 'McKinsey'];
 ---
 
 <Base title={SITE.title} description={SITE.description}>
   <!-- HERO -->
   <section class="hero wrap">
-    <p class="readout readout--accent eyebrow">GTM Strategy · Cloud &amp; AI Platforms</p>
+    <p class="readout readout--accent eyebrow">Ecosystem Strategy · Alliances · Enterprise AI</p>
     <h1>Kamesh Vemu</h1>
-    <p class="subhead">GTM strategy executive for cloud &amp; AI platforms. Engineer first.</p>
+    <p class="subhead">I turn partner capability into enterprise revenue.</p>
     <p class="intro">
-      I've spent 15+ years building go-to-market strategy for enterprise technology — leading GTM for
-      VMware's $500M+ ARR Cross-Cloud platform, standing up the GTM strategy function for EDB's AI
-      data platform, and shipping EDB Envoy, a production agentic RAG system, from concept to
-      enterprise-wide deployment. Before strategy, I designed silicon: the industry's first 10G
-      Ethernet switch at Broadcom/NetLogic and x86 microprocessors at AMD. That arc — from
-      transistors to term sheets — is the throughline in how I work and what I write about.
+      Fifteen years building alliance strategy, co-sell motions, and partner-led go-to-market for
+      cloud and AI platforms at VMware, EDB, Salesforce, Cummins, and McKinsey. I work where
+      ecosystem strategy meets enterprise revenue: multi-party alliances with NVIDIA, IBM, and
+      Supermicro, GSI and hyperscaler co-sell, and portfolio P&amp;L ownership at scale.
     </p>
 
     <div class="cta">
@@ -58,10 +55,6 @@ const silicon = ['Broadcom', 'AMD', 'Silicon Graphics'];
       <div class="cred">
         <span class="readout">Strategy &amp; GTM</span>
         <ul>{credentials.map((c) => <li>{c}</li>)}</ul>
-      </div>
-      <div class="cred">
-        <span class="readout readout--accent">Silicon foundation</span>
-        <ul>{silicon.map((c) => <li>{c}</li>)}</ul>
       </div>
     </div>
   </section>
