@@ -17,7 +17,7 @@ export const resume = {
       org: 'EDB (EnterpriseDB)',
       role: 'Senior Director, Ecosystem Success & Growth',
       period: 'Oct 2025 to Present',
-      location: 'Santa Clara, CA',
+      location: 'Santa Clara, CA · Remote',
       intro:
         "Lead the partner ecosystem for EDB's AI platform, converting alliance and channel capability into enterprise revenue. Retained the 14-person delivery team built for the AI services portfolio.",
       bullets: [
@@ -27,7 +27,7 @@ export const resume = {
         },
         {
           label: 'Financial services co-engineering',
-          body: 'Deliver validated stacks for accounts including Mastercard and JPMorgan Chase, converting partner capability into [$X] in new ARR.',
+          body: 'Deliver validated stacks for accounts including Mastercard and JPMorgan Chase, converting partner capability into new ARR.',
         },
         {
           label: 'Productized co-sell',
@@ -53,7 +53,7 @@ export const resume = {
       bullets: [
         {
           label: 'Rai',
-          body: "Took EDB's agentic AI support product from concept to [DEPLOYMENT SCOPE], owning the full offer lifecycle. Delivered a 30% deflection improvement and 25% faster time-to-resolution within six months.",
+          body: "Took EDB's agentic AI support product from concept to enterprise-wide deployment, owning the full offer lifecycle. Delivered a 30% deflection improvement and 25% faster time-to-resolution within six months.",
         },
         {
           label: 'Pricing and packaging',
@@ -75,7 +75,7 @@ export const resume = {
       bullets: [
         {
           label: 'GenAI alliances',
-          body: 'Built the joint GTM programs, alliance strategy, and co-sell execution with NVIDIA, Hugging Face, and Run:ai that established VMware as an enterprise GenAI platform, generating $500M+ in partner-sourced pipeline.',
+          body: 'Built the joint GTM programs, alliance strategy, and co-sell execution with NVIDIA, Hugging Face, and Run:ai that established VMware as an enterprise GenAI platform, generating $500M+ in partner-sourced and influenced pipeline.',
         },
         {
           label: 'Partner-led services',
@@ -98,7 +98,7 @@ export const resume = {
       period: 'Jul 2020 to Apr 2022',
       location: 'Palo Alto, CA',
       intro:
-        'Owned the global portfolio of customer success and experience products, professional services, and cloud services across all VMware franchises, with P&L accountability for $300M ARR growing at 25% CAGR. Led a team of 3 across CX Pillars, Solutions, and Services, with delivery scaled through partners.',
+        'Owned the global portfolio of customer success and experience products, professional services, and cloud services across all VMware franchises, with P&L accountability for $300M ARR growing at 25% CAGR. Led a team of 3 across CX Pillars, Solutions, and Services.',
       bullets: [
         {
           label: 'Partner-led delivery',
@@ -146,7 +146,7 @@ export const resume = {
         },
         {
           label: 'Operating model',
-          body: 'Built the frameworks and performance infrastructure connecting customer success execution to retention and expansion outcomes.',
+          body: 'Built the frameworks, planning cadences, and performance infrastructure connecting customer success execution to retention and expansion outcomes.',
         },
       ],
     },
@@ -155,11 +155,12 @@ export const resume = {
       role: 'Director, Growth Initiatives (Industrial IoT and AI/ML)',
       period: 'Jan 2016 to Mar 2017',
       location: 'Indianapolis, IN',
-      intro: '',
+      intro:
+        "Led GTM strategy and product growth for Cummins' Industrial IoT portfolio, covering the Data Enabled Services platform and telematics across the global installed base.",
       bullets: [
         {
           label: 'Monetization strategy',
-          body: "Built the monetization model for Cummins' IoT and telematics platform, creating a recurring revenue stream from connected assets across the global installed base.",
+          body: 'Built the monetization model for the IoT and telematics platform, creating a recurring revenue stream from connected assets.',
         },
         {
           label: 'Analytics CoE',
@@ -172,7 +173,8 @@ export const resume = {
       role: 'Director, Corporate Strategy',
       period: 'Jun 2013 to Jan 2016',
       location: 'Columbus, IN',
-      intro: '',
+      intro:
+        "Led corporate strategy and business development for growth initiatives across Cummins' worldwide organization, focused on Industrial IoT, digital services, and new market entry.",
       bullets: [
         {
           label: 'Partnerships closed',
@@ -193,11 +195,12 @@ export const resume = {
       role: 'Management Consultant',
       period: 'Apr 2011 to Jun 2013',
       location: 'Chicago, IL',
-      intro: '',
+      intro:
+        'Delivered strategy and operational leadership for Fortune 500 and market-leading clients in digital technology, TMT, and consumer electronics.',
       bullets: [
         {
           label: 'Client impact',
-          body: 'Generated $150M+ in measurable impact across GTM strategy, market entry, and operational transformation for Fortune 500 clients in digital technology, TMT, and consumer electronics.',
+          body: 'Generated $150M+ in measurable impact across GTM strategy, market entry, and operational transformation engagements.',
         },
         {
           label: 'Executive engagement',
@@ -217,7 +220,7 @@ export const resume = {
   ],
   technical: {
     heading: 'Technical Foundation',
-    org: 'AMD · Broadcom/NetLogic · Silicon Graphics · 2002 to [END DATE]',
+    org: 'AMD · Broadcom/NetLogic · Silicon Graphics · 2002 to 2010 · Mountain View, CA',
     body: "Designed next-generation x86 microprocessors at AMD and industry-leading 10G Ethernet silicon at NetLogic, with earlier work in Silicon Graphics' microprocessor group. This background is why product and engineering teams engage with me as a peer.",
   },
   education: [
