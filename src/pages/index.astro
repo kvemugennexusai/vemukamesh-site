@@ -1,13 +1,6 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { SITE, WRITING_CATEGORIES } from '../consts';
-import { sortByDate, formatDate, readMinutes } from '../utils';
-
-const posts = (await getCollection('writing')).sort(sortByDate);
-const recent = posts.slice(0, 3);
-const catLabel = (slug: string) =>
-  WRITING_CATEGORIES.find((c) => c.slug === slug)?.label ?? '';
+import { SITE } from '../consts';
 
 const highlights = [
   {
@@ -73,29 +66,6 @@ const credentials = ['VMware', 'EDB', 'Salesforce', 'Cummins', 'McKinsey'];
       ))}
     </div>
   </section>
-
-  <!-- RECENT WRITING -->
-  <section class="wrap block">
-    <div class="block-head">
-      <h2>Recent writing</h2>
-      <a class="alllink readout" href="/writing">All essays →</a>
-    </div>
-    <ul class="post-list">
-      {recent.map((p) => (
-        <li>
-          <a href={`/writing/${p.id}/`}>
-            <div class="pl-meta readout">
-              <span class="pl-cat">{catLabel(p.data.category)}</span>
-              <time datetime={p.data.pubDate.toISOString()}>{formatDate(p.data.pubDate)}</time>
-              <span>{readMinutes(p.body)} min read</span>
-            </div>
-            <h3>{p.data.title}</h3>
-            <p>{p.data.description}</p>
-          </a>
-        </li>
-      ))}
-    </ul>
-  </section>
 </Base>
 
 <style>
@@ -154,9 +124,6 @@ const credentials = ['VMware', 'EDB', 'Salesforce', 'Cummins', 'McKinsey'];
   }
 
   .block { padding-top: clamp(3rem, 7vw, 5rem); }
-  .block-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.8rem; }
-  .alllink { text-decoration: none; white-space: nowrap; }
-  .alllink:hover { color: var(--accent-ink); }
 
   .cards {
     display: grid;
@@ -179,15 +146,6 @@ const credentials = ['VMware', 'EDB', 'Salesforce', 'Cummins', 'McKinsey'];
   .card-title { font-family: var(--font-display); font-size: 1.32rem; line-height: 1.15; color: var(--ink); margin: 0.7rem 0 0.5rem; }
   .card p { color: var(--slate); font-size: 1rem; }
   .card-go { position: absolute; bottom: 1.2rem; left: 1.5rem; color: var(--accent); font-size: 1.1rem; }
-
-  .post-list { list-style: none; padding: 0; }
-  .post-list li + li { border-top: 1px solid var(--line); }
-  .post-list a { display: block; padding: 1.5rem 0; text-decoration: none; color: var(--ink); }
-  .post-list a:hover h3 { color: var(--accent-ink); }
-  .pl-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; margin-bottom: 0.5rem; }
-  .pl-cat { color: var(--accent); }
-  .post-list h3 { margin-bottom: 0.35rem; }
-  .post-list p { color: var(--slate); max-width: 68ch; }
 
   @media (max-width: 560px) {
     .subhead { max-width: none; }
