@@ -27,8 +27,10 @@ const contacts = r.contacts.map((c) => esc(c.label)).join(' &nbsp;·&nbsp; ');
 const experience = r.experience.map((j) => `
   <article class="job">
     <div class="job-head"><h3>${esc(j.org)}</h3><span class="period">${esc(j.period)}</span></div>
-    <p class="role">${esc(j.role)}</p>
-    <ul>${j.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
+    <p class="role">${esc(j.role)}${j.location ? ` <span class="loc">· ${esc(j.location)}</span>` : ''}</p>
+    ${j.intro ? `<p class="intro">${esc(j.intro)}</p>` : ''}
+    ${j.bullets.length ? `<ul>${j.bullets.map((b) => `<li><strong>${esc(b.label)}:</strong> ${esc(b.body)}</li>`).join('')}</ul>` : ''}
+    ${j.note ? `<p class="note">${esc(j.note)}</p>` : ''}
   </article>`).join('');
 
 const education = r.education.map((e) => `
@@ -42,7 +44,8 @@ body { font-family: 'Source Serif 4', Georgia, serif; color: #1a1f24; font-size:
 h1,h2,h3 { font-family: 'Fraunces', Georgia, serif; }
 .head { border-bottom: 2px solid #14181c; padding-bottom: 9px; margin-bottom: 12px; }
 .head h1 { font-size: 25pt; font-weight: 600; letter-spacing: -0.01em; }
-.title { color: #0a4a52; font-size: 10.5pt; margin: 3px 0 7px; }
+.title { color: #0a4a52; font-size: 10.5pt; margin: 3px 0 2px; }
+.subtitle { font-family: 'IBM Plex Mono', monospace; font-size: 7.8pt; color: #545b64; margin-bottom: 6px; }
 .contacts { font-family: 'IBM Plex Mono', monospace; font-size: 7.8pt; color: #545b64; letter-spacing: 0.01em; }
 .sec { margin-top: 12px; }
 .sec-h { font-family: 'IBM Plex Mono', monospace; font-size: 8pt; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #0f6e78; border-bottom: 1px solid #e4e2dd; padding-bottom: 4px; margin-bottom: 7px; }
@@ -52,6 +55,9 @@ h1,h2,h3 { font-family: 'Fraunces', Georgia, serif; }
 .job-head h3 { font-size: 11.5pt; font-weight: 600; }
 .period { font-family: 'IBM Plex Mono', monospace; font-size: 7.6pt; color: #545b64; white-space: nowrap; }
 .role { font-family: 'Fraunces', serif; font-style: italic; color: #2a3138; margin: 1px 0 4px; font-size: 10pt; }
+.loc { color: #545b64; }
+.intro { color: #2a3138; margin-bottom: 3px; }
+.note { color: #545b64; font-size: 9pt; margin-top: 3px; }
 ul { padding-left: 15px; }
 li { margin-top: 2.5px; color: #2a3138; }
 li::marker { color: #0f6e78; }
@@ -65,6 +71,7 @@ li::marker { color: #0f6e78; }
 <div class="head">
   <h1>${esc(r.name)}</h1>
   <p class="title">${esc(r.title)}</p>
+  <p class="subtitle">${esc(r.subtitle)}</p>
   <p class="contacts">${contacts}</p>
 </div>
 <div class="sec"><div class="sec-h">Summary</div><p class="summary">${esc(r.summary)}</p></div>

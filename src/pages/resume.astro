@@ -5,7 +5,7 @@ import { resume as r } from '../data/resume.mjs';
 
 <Base
   title="Résumé"
-  description="Résumé of Kamesh Vemu — Senior Director, GTM Strategy & Operations. VMware, EDB, Salesforce, McKinsey; silicon engineering foundation."
+  description="Résumé of Kamesh Vemu, Senior Director, Ecosystem Success & Growth. Alliances, partner ecosystem, and GTM strategy for enterprise AI platforms."
 >
   <section class="wrap resume">
     <div class="topbar">
@@ -19,6 +19,7 @@ import { resume as r } from '../data/resume.mjs';
     <header class="r-head">
       <h1>{r.name}</h1>
       <p class="r-title">{r.title}</p>
+      <p class="r-subtitle readout">{r.subtitle}</p>
       <ul class="r-contacts readout">
         {r.contacts.map((c) => (
           <li>{c.href ? <a href={c.href}>{c.label}</a> : c.label}</li>
@@ -39,10 +40,19 @@ import { resume as r } from '../data/resume.mjs';
             <h3>{job.org}</h3>
             <span class="readout period">{job.period}</span>
           </div>
-          <p class="job-role">{job.role}</p>
-          <ul class="job-bullets">
-            {job.bullets.map((b) => <li>{b}</li>)}
-          </ul>
+          <p class="job-role">
+            {job.role}
+            {job.location && <span class="job-loc"> · {job.location}</span>}
+          </p>
+          {job.intro && <p class="job-intro">{job.intro}</p>}
+          {job.bullets.length > 0 && (
+            <ul class="job-bullets">
+              {job.bullets.map((b) => (
+                <li><strong>{b.label}:</strong> {b.body}</li>
+              ))}
+            </ul>
+          )}
+          {job.note && <p class="job-note">{job.note}</p>}
         </article>
       ))}
     </section>
@@ -84,7 +94,8 @@ import { resume as r } from '../data/resume.mjs';
 
   .r-head { padding-bottom: 1.6rem; border-bottom: 2px solid var(--ink); }
   .r-head h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 0.4rem; }
-  .r-title { color: var(--accent-ink); font-size: 1.05rem; max-width: 60ch; margin-bottom: 1rem; }
+  .r-title { color: var(--accent-ink); font-size: 1.05rem; max-width: 60ch; margin-bottom: 0.3rem; }
+  .r-subtitle { color: var(--slate); text-transform: none; letter-spacing: 0.02em; margin-bottom: 1rem; }
   .r-contacts { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; text-transform: none; letter-spacing: 0.02em; }
   .r-contacts li { color: var(--slate); }
   .r-contacts li + li::before { content: '·'; margin-right: 1rem; color: var(--line-strong); }
@@ -110,9 +121,13 @@ import { resume as r } from '../data/resume.mjs';
   .job-head h3 { font-size: 1.2rem; }
   .period { color: var(--slate); white-space: nowrap; }
   .job-role { font-family: var(--font-display); font-style: italic; color: var(--ink-soft); margin: 0.15rem 0 0.6rem; }
+  .job-loc { color: var(--slate); }
+  .job-intro { color: var(--ink-soft); max-width: 74ch; margin-bottom: 0.6rem; }
   .job-bullets { padding-left: 1.2em; }
   .job-bullets li { margin-top: 0.45em; color: var(--ink-soft); }
+  .job-bullets li strong { color: var(--ink); font-weight: 600; }
   .job-bullets li::marker { color: var(--accent); }
+  .job-note { color: var(--slate); font-size: 0.95rem; margin-top: 0.6rem; }
 
   .tech-org { font-weight: 600; color: var(--ink); margin-bottom: 0.5rem; }
   .tech-body { color: var(--ink-soft); max-width: 74ch; }
