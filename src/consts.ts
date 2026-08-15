@@ -1,8 +1,8 @@
 export const SITE = {
   title: 'Kamesh Vemu',
-  tagline: 'GTM strategy executive for cloud & AI platforms. Engineer first.',
+  tagline: 'GTM Strategy · Alliances',
   description:
-    'Kamesh Vemu — senior GTM strategy & operations executive for cloud and AI platforms (VMware, EDB, Salesforce, McKinsey) with a silicon engineering foundation (Broadcom, AMD).',
+    'Kamesh Vemu, ecosystem strategy and alliances leader for enterprise AI platforms. EDB, VMware, Salesforce, McKinsey.',
   url: 'https://vemukamesh.com',
   author: 'Kamesh Vemu',
   email: 'vemukamesh@gmail.com',
@@ -13,22 +13,22 @@ export const SITE = {
 /** Writing sections, in reading order. `slug` is the frontmatter `category` value. */
 export const WRITING_CATEGORIES = [
   {
-    slug: 'customer-success',
-    label: 'Customer Success',
-    blurb:
-      'Monetizing and operationalizing customer success — offering design, pricing, value realization, and the financial case behind it.',
-  },
-  {
     slug: 'ecosystem-strategy',
     label: 'Ecosystem Strategy & Business Development',
     blurb:
-      'Partnerships and GTM across the cloud and gen-AI ecosystem — hyperscalers, global system integrators, and where enterprise value accrues.',
+      'Partnerships and GTM across the cloud and gen-AI ecosystem: hyperscalers, global system integrators, and where enterprise value accrues.',
+  },
+  {
+    slug: 'customer-success',
+    label: 'Customer Success',
+    blurb:
+      'Monetizing and operationalizing customer success: offering design, pricing, value realization, and the financial case behind it.',
   },
   {
     slug: 'builder-series',
     label: 'Builder Series',
     blurb:
-      'Hands-on systems work from edge to data center — a four-machine AI lab, benchmarked end to end by a strategist who still writes code.',
+      'Hands-on systems work from edge to data center: a four-machine AI lab, benchmarked end to end by a strategist who still writes code.',
   },
 ] as const;
 
