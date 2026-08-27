@@ -5,7 +5,7 @@ const projects = [
   {
     name: 'Multi-Party AI Alliances',
     org: 'EDB',
-    track: 'Partnerships',
+    track: 'Partnerships & BD',
     period: '2025 to Present',
     metrics: ['NVIDIA, IBM, Supermicro', '$50M+ partner-influenced pipeline'],
     body: `Scaling EDB's AI platform through ISV, GSI, and OEM collaboration, co-engineering validated AI stacks for financial services accounts, and packaging capability into repeatable co-sell offers with GSIs and regional SIs.`,
@@ -13,15 +13,15 @@ const projects = [
   {
     name: 'Rai, Agentic AI Support Product',
     org: 'EDB',
-    track: 'Customer experience',
+    track: 'Technical',
     period: '2024 to 2025',
     metrics: ['30% deflection', '25% faster resolution', '6 months'],
-    body: `Owned the full offer lifecycle from concept to enterprise-wide deployment, delivered through a team of 14. Set the pricing, offer tiers, and consumption frameworks for the AI services portfolio around them.`,
+    body: `Took an agentic RAG support system from concept to enterprise-wide deployment, owning the full offer lifecycle through a team of 14, and setting the pricing, offer tiers, and consumption frameworks around it.`,
   },
   {
     name: 'Enterprise GenAI Ecosystem',
     org: 'VMware',
-    track: 'Ecosystem strategy',
+    track: 'Partnerships & BD',
     period: '2022 to 2024',
     metrics: ['NVIDIA, Hugging Face, Run:ai', '$500M+ pipeline'],
     body: `Joint GTM programs, alliance strategy, and co-sell execution that established VMware as an enterprise GenAI platform, with vertical motions across financial services, healthcare, retail, and public sector.`,
@@ -29,41 +29,47 @@ const projects = [
   {
     name: '$300M ARR Portfolio P&L',
     org: 'VMware',
-    track: 'Customer experience',
+    track: 'Partnerships & BD',
     period: '2020 to 2022',
     metrics: ['$300M ARR', '25% CAGR', '3 verticals'],
-    body: `Global CX and cloud services portfolio across all VMware franchises, with a partner-led delivery framework that scaled reach without proportional headcount, and expansion into Telco, CSP, and SLED.`,
+    body: `Global cloud services portfolio across all VMware franchises, with a partner-led delivery model that scaled reach without proportional headcount, and expansion into Telco, CSP, and SLED.`,
   },
   {
     name: 'Business Value Platform',
     org: 'Salesforce',
-    track: 'Customer experience',
+    track: 'Partnerships & BD',
     period: '2017 to 2019',
     metrics: ['ROI frameworks', 'Win-rate improvement'],
-    body: `Built the ROI frameworks, Business Capability Value Maps, and commercial narrative tools supporting enterprise sales cycles for the Customer Success organization, improving win rates on platform deals across Sales, Service, and Marketing Cloud accounts.`,
+    body: `Built the ROI frameworks, Business Capability Value Maps, and commercial narrative tools supporting enterprise sales cycles, improving win rates on platform deals across Sales, Service, and Marketing Cloud accounts.`,
   },
   {
     name: 'Industrial IoT Partnerships',
     org: 'Cummins',
-    track: 'Partnerships',
+    track: 'Partnerships & BD',
     period: '2013 to 2017',
     metrics: ['$50M+ closed', 'BCG Digital Ventures'],
     body: `Originated, structured, and closed two strategic technology partnerships in emerging digital services markets; built the monetization model for the IoT and telematics platform.`,
   },
+  {
+    name: 'x86 & 10G Ethernet Silicon',
+    org: 'AMD · Broadcom/NetLogic · Silicon Graphics',
+    track: 'Technical',
+    period: '2002 to 2010',
+    metrics: ['x86 microprocessors (AMD)', "Industry's first 10G Ethernet switch (NetLogic)"],
+    body: `Design engineer roles across three silicon companies: high-performance x86 microprocessor architecture at AMD, the industry's first 10G Ethernet switch at Broadcom/NetLogic, and earlier microprocessor work at Silicon Graphics, the engineering foundation for working with product and engineering teams as a peer.`,
+  },
 ];
-
-const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Graphics, working on x86 microprocessors and 10G Ethernet silicon.`;
 ---
 
 <Base
   title="Projects"
-  description="Selected work from Kamesh Vemu across customer experience portfolios, strategic partnerships, and ecosystem strategy for enterprise AI and cloud platforms."
+  description="Selected work from Kamesh Vemu across strategic partnerships, business development, and technical projects for enterprise AI and cloud platforms."
 >
   <section class="wrap head">
     <p class="readout readout--accent">Selected work</p>
     <h1>Projects</h1>
     <p class="lede">
-      CX portfolios, partnerships, and ecosystem strategy, measured in revenue, adoption, and
+      Partnerships, business development, and technical work, measured in revenue, adoption, and
       partner-sourced pipeline.
     </p>
   </section>
@@ -88,7 +94,6 @@ const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Grap
         </article>
       ))}
     </div>
-    <p class="engineering">{engineering}</p>
   </section>
 </Base>
 
@@ -127,14 +132,6 @@ const engineering = `Earlier: design engineer at AMD, NetLogic, and Silicon Grap
     letter-spacing: 0.05em;
   }
   .proj-main p { color: var(--ink-soft); max-width: 66ch; font-size: 1.08rem; }
-
-  .engineering {
-    border-top: 1px solid var(--line);
-    padding-top: 1.6rem;
-    color: var(--slate);
-    font-size: 0.98rem;
-    max-width: 66ch;
-  }
 
   @media (max-width: 680px) {
     .proj { grid-template-columns: 1fr; gap: 0.9rem; }

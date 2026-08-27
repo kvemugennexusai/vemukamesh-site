@@ -1,8 +1,8 @@
 export const SITE = {
   title: 'Kamesh Vemu',
-  tagline: 'CX · Partnerships · Ecosystem',
+  tagline: 'Partnerships · BD · Technical',
   description:
-    'Kamesh Vemu works across customer experience, partnerships, and ecosystem strategy for enterprise AI and cloud platforms. EDB, VMware, Salesforce, McKinsey.',
+    'Kamesh Vemu works across strategic partnerships, business development, and ecosystem strategy for enterprise AI and cloud platforms, backed by a technical foundation in silicon engineering. EDB, VMware, Salesforce, McKinsey.',
   url: 'https://vemukamesh.com',
   author: 'Kamesh Vemu',
   email: 'vemukamesh@gmail.com',
