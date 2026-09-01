@@ -6,24 +6,22 @@ import { sortWithinCategory, formatDate, readMinutes } from '../../utils';
 
 const posts = await getCollection('writing');
 
-const sections = WRITING_CATEGORIES.filter((cat) => cat.slug !== 'customer-success')
-  .map((cat) => ({
-    ...cat,
-    posts: posts.filter((p) => p.data.category === cat.slug).sort(sortWithinCategory),
-  }))
-  .filter((s) => s.posts.length > 0);
+const sections = WRITING_CATEGORIES.map((cat) => ({
+  ...cat,
+  posts: posts.filter((p) => p.data.category === cat.slug).sort(sortWithinCategory),
+})).filter((s) => s.posts.length > 0);
 ---
 
 <Base
   title="Writing"
-  description="Essays on alliances, partner-led growth, enterprise GTM, and where enterprise AI value accrues, by Kamesh Vemu."
+  description="Essays on alliances, partner-led growth, monetized customer success, and where enterprise AI value accrues, by Kamesh Vemu."
 >
   <section class="wrap head">
     <p class="readout readout--accent">{posts.length} essays · {sections.length} series</p>
     <h1>Writing</h1>
     <p class="lede">
-      Field notes on partnerships and business development across the cloud and AI ecosystem, and a
-      hands-on edge-to-data-center systems series.
+      Field notes on partnerships and business development across the cloud and AI ecosystem,
+      monetized customer success, and a hands-on edge-to-data-center systems series.
     </p>
   </section>
 
@@ -148,7 +146,7 @@ const sections = WRITING_CATEGORIES.filter((cat) => cat.slug !== 'customer-succe
   /* ---------- tab row: three panes, one open ---------- */
   .tabs {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.6rem;
     padding-top: 0.4rem;
     margin-bottom: 2rem;
